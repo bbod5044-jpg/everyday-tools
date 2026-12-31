@@ -58,6 +58,8 @@
  ]
 }
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -167,27 +169,43 @@
 
       <div class="result" id="out" aria-live="polite"></div>
       <p class="hint">An estimate, not a prescription. Nothing you type leaves your device.</p>
+      <p class="note"><strong>General information, not medical advice.</strong> If you have a health condition, are pregnant or take regular medication, ask a doctor before changing how you eat.</p>
     </form>
 
     <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
     <article class="tool-body">
       <h2>What this calculator works out</h2>
-      <p>Your daily calorie need is built from three numbers, and it is worth knowing which one you are looking at.</p>
-      <p><strong>BMR</strong> (basal metabolic rate) is the energy your body spends keeping you alive at complete rest: breathing, circulating blood, keeping your brain and organs running. It is usually 60&ndash;70% of everything you burn. It is calculated with the Mifflin&ndash;St Jeor equation, which is the one most dietitians use today:</p>
-      <div class="formula"><code>BMR = 10 &times; weight(kg) + 6.25 &times; height(cm) &minus; 5 &times; age + 5<br>BMR = 10 &times; weight(kg) + 6.25 &times; height(cm) &minus; 5 &times; age &minus; 161</code><br><span style="font-size:13px;color:var(--muted)">first line for men, second for women</span></div>
-      <p><strong>TDEE</strong> (total daily energy expenditure) is the BMR multiplied by an activity factor between 1.2 and 1.9. It is what you actually burn on a normal day, including walking, working and training.</p>
-      <p><strong>Your target</strong> is the TDEE plus or minus the goal you picked: about 500 kcal less to lose around half a kilo a week, about 300 kcal more for a slow gain.</p>
+      <p>Your daily calorie need is built from two numbers. The first is the energy your body spends keeping you alive at complete rest, called the basal metabolic rate, or BMR. It covers breathing, circulation, keeping your organs and brain running, and it is usually 60&ndash;70% of everything you burn in a day. The second is everything else: walking, working, standing, training. Multiply the first by an activity factor and you get your total daily energy expenditure, the TDEE.</p>
+      <p>The calculator shows both, then adjusts the TDEE for the goal you picked: about 500 kcal less to lose roughly half a kilo a week, about 300 kcal more for a slow gain.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>The resting figure uses the Mifflin&ndash;St Jeor equation, published in 1990 in the <em>American Journal of Clinical Nutrition</em> and still the equation most dietitians use, because it predicts resting energy expenditure more accurately than the older Harris&ndash;Benedict formula for most people:</p>
+      <div class="formula"><code>BMR = 10 &times; weight(kg) + 6.25 &times; height(cm) &minus; 5 &times; age + 5<br>BMR = 10 &times; weight(kg) + 6.25 &times; height(cm) &minus; 5 &times; age &minus; 161</code><br><span style="font-size:13px;color:var(--muted)">the first line is for men, the second for women</span></div>
+      <p>The activity multipliers are the standard ones used alongside it: 1.2 for a sedentary day, 1.375 for light exercise one to three days a week, 1.55 for three to five days, 1.725 for six or seven, and 1.9 for a physical job or two sessions a day.</p>
+
+      <h2>Who it is for</h2>
+      <p>Adults between roughly 18 and 65 who want a starting number for losing, keeping or gaining weight, and who are otherwise healthy. It is useful for planning meals, for checking whether a diet app's target is sane, and for coaches setting a first target for a client.</p>
+      <p>It is not built for children or teenagers, who need growth-adjusted figures; for pregnancy or breastfeeding; for athletes in heavy training, whose expenditure is far above any multiplier; or for anyone with a thyroid condition, kidney disease, diabetes or a history of disordered eating. Those cases need a doctor or a registered dietitian.</p>
+
+      <h2>A worked example</h2>
+      <p>A 35-year-old woman, 165 cm tall and 68 kg, exercises three to five days a week and wants to lose weight.</p>
+      <ul>
+        <li>BMR = 10 &times; 68 + 6.25 &times; 165 &minus; 5 &times; 35 &minus; 161 = <strong>1,375 kcal</strong></li>
+        <li>Maintenance = 1,375 &times; 1.55 = <strong>2,132 kcal</strong></li>
+        <li>Target with a 500 kcal deficit = <strong>1,632 kcal a day</strong></li>
+        <li>At a 20/50/30 split that is about <strong>82 g of protein</strong>, 204 g of carbohydrate and 54 g of fat</li>
+      </ul>
+      <p>She should expect to lose about 0.45 kg a week on that target, and to need a new target after 5&ndash;7 kg, because a lighter body burns less.</p>
 
       <h2>How to read the result</h2>
       <ul>
-        <li><strong>The big number</strong> is your daily calorie target for the goal you chose. That is the number to plan meals around.</li>
-        <li><strong>At rest (BMR)</strong> is the floor your body needs. Eating far below it for weeks costs you muscle and energy, and it is rarely a good idea without a doctor.</li>
-        <li><strong>Maintenance (TDEE)</strong> is what you burn now. If you eat this, your weight stays where it is.</li>
-        <li><strong>Protein, carbs and fat</strong> split the target 20/50/30 by calories (4 kcal per gram of protein or carbohydrate, 9 kcal per gram of fat). It is a reasonable starting point, not a rule; protein between 1.6 and 2.2 g per kg of body weight is what protects muscle while you lose fat, so raise the protein share if you train hard.</li>
+        <li><strong>The big number</strong> is your daily target for the goal you chose. Plan meals around it.</li>
+        <li><strong>At rest (BMR)</strong> is the floor your body needs. Eating far below it for weeks costs you muscle and energy.</li>
+        <li><strong>Maintenance (TDEE)</strong> is what you burn now. Eat this and your weight stays put.</li>
+        <li><strong>Protein, carbs and fat</strong> split the target 20/50/30 by calories, using 4 kcal per gram of protein or carbohydrate and 9 kcal per gram of fat. It is a reasonable starting point; protein between 1.6 and 2.2 g per kg of body weight is what protects muscle while you lose fat.</li>
       </ul>
 
       <h2>Typical daily needs</h2>
-      <p>For adults at a healthy weight, the usual spread looks like this. Use it to sanity-check the number you got above.</p>
       <table class="t">
         <thead><tr><th>Activity</th><th>Men</th><th>Women</th></tr></thead>
         <tbody>
@@ -199,17 +217,19 @@
       </table>
 
       <h2>How accurate is it?</h2>
-      <p>Expect the answer to be within about 10% of your true need. Two people of the same age, height and weight can differ by several hundred calories because of muscle mass, genetics, sleep, medication and how much they fidget. The activity multipliers are the weakest part: most people overestimate how active they are, so if you are unsure, pick the lower level.</p>
-      <p>The honest test is the scale. Eat the target for two to three weeks and watch the weekly average, not the daily number. If your weight has not moved in the direction you wanted, adjust the target by 200&ndash;300 kcal and give it another two weeks.</p>
+      <p>Expect the answer to be within about 10% of your true need. Two people of the same age, height and weight can differ by several hundred calories because of muscle mass, genetics, sleep, medication and how much they move without noticing. The activity multiplier is the weakest part, and most people overestimate their activity, so when in doubt pick the lower level.</p>
+      <p>The honest test is the scale. Eat the target for two to three weeks and watch the weekly average, not the daily number. If your weight has not moved the way you wanted, change the target by 200&ndash;300 kcal and give it another two weeks.</p>
 
       <h2>Where people go wrong</h2>
       <ul>
         <li>Cutting too hard. A 500 kcal deficit is sustainable; a 1,200 kcal crash usually ends in a rebound.</li>
         <li>Counting the gym and forgetting the rest of the day. An hour of training is a small part of the week.</li>
-        <li>Weighing yourself daily and panicking. Body weight swings 1&ndash;2 kg on water and food alone.</li>
-        <li>Ignoring drinks, oil and sauces, which are the easiest calories to miss.</li>
+        <li>Weighing daily and panicking. Body weight swings 1&ndash;2 kg on water and food alone.</li>
+        <li>Missing the easy calories: drinks, oil, sauces, and the handful of nuts that never gets counted.</li>
       </ul>
-      <p>This page is general information. Pregnancy, eating disorders, diabetes, kidney disease and some medications change the picture completely, and those cases belong with a doctor or a registered dietitian.</p>
+
+      <h2>Medical note</h2>
+      <p>This is general information, not medical advice. If you have a health condition, are pregnant or breastfeeding, take regular medication or have had an eating disorder, talk to a doctor or a registered dietitian before changing how much you eat.</p>
       <p class="updated">Last updated 31 December 2026.</p>
 
     </article>
@@ -301,6 +321,9 @@
       <a href="../age-calculator/">Age Calculator</a>
       <a href="../unit-converter/">Unit Converter</a>
       <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
     </nav>
   </div>
 </footer>

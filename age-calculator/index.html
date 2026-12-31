@@ -58,6 +58,8 @@
  ]
 }
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -95,29 +97,36 @@
     <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
     <article class="tool-body">
       <h2>What this calculator does</h2>
-      <p>It works out the exact interval between two dates as a person would say it: years, then months, then the days left over. It also gives the totals in days and months, the weekday you were born on, and how long until your next birthday.</p>
-      <p>The arithmetic is calendar arithmetic, not division. A year is counted only once the same month and day come round again, and months are counted with their real lengths, which is why a 31 January to 1 March gap is one month and one day rather than &ldquo;30 days&rdquo;. Leap days are handled by the calendar itself, so 29 February birthdays land on 1 March in ordinary years.</p>
+      <p>It works out the exact interval between two dates the way a person would say it: years, then months, then the days left over. It also gives the totals in days and months, the weekday you were born on, and how long until your next birthday.</p>
+
+      <h2>How the arithmetic works</h2>
+      <p>There is no single formula, because a year is not a fixed number of days. The calculator counts calendar units: a year is added only when the same month and day come round again, and months are counted with their real lengths. That is why 31 January to 1 March is one month and one day rather than &ldquo;30 days&rdquo;, and why a birthday on 29 February lands on 1 March in ordinary years. The dates follow the ISO 8601 order (year, month, day), and the totals use the Gregorian calendar, which is what every form, passport and school system uses today.</p>
+
+      <h2>Who it is for</h2>
+      <p>Anyone filling in a form that wants an age in years, months and days, which is most visa, residency and medical paperwork. Parents checking school-entry cut-off dates, people working out how old they will be at a wedding or a graduation, and anyone who needs the weekday of a birth date for an identity check.</p>
+      <p>It is a date calculator, not a legal authority: where an official age matters, the rule that applies is the one in the document you are filling in, including its cut-off date and timezone.</p>
+
+      <h2>A worked example</h2>
+      <p>Born 11 April 2000, and asking the age on 31 December 2026:</p>
+      <ul>
+        <li>26 full years to 11 April 2026, then 8 months to 11 December 2026, then 20 days to 31 December</li>
+        <li>So the age is <strong>26 years, 8 months and 20 days</strong></li>
+        <li>That is <strong>9,760 days</strong> in total, or 320 months</li>
+        <li>The next birthday is 11 April 2027, which is <strong>101 days away</strong>, and it turns 27</li>
+        <li>The birth date fell on a <strong>Tuesday</strong></li>
+      </ul>
 
       <h2>How to read the result</h2>
       <ul>
-        <li><strong>Years, months, days</strong> is the form most forms and officials want.</li>
-        <li><strong>Total days</strong> is the raw count since birth, useful for medical or statistical calculations.</li>
-        <li><strong>Next birthday</strong> tells you how many days are left and which weekday it falls on, plus the age you will turn.</li>
-        <li><strong>Born on</strong> gives the weekday of the birth date, which is often asked for in identity checks.</li>
+        <li><strong>Years, months, days</strong> is the form most officials want.</li>
+        <li><strong>Total days</strong> is the raw count since birth, useful for medical or statistical work.</li>
+        <li><strong>Next birthday</strong> gives the days left, the weekday it falls on and the age you will turn.</li>
+        <li><strong>Born on</strong> gives the weekday of the birth date.</li>
       </ul>
-      <p>You can set the second date to anything: a future date to see how old you will be at a wedding or a graduation, or a past date to check the age you were at a specific event.</p>
-
-      <h2>Where exact ages are used</h2>
-      <ul>
-        <li>Visa, passport and residency forms, which usually want years, months and days or the exact age on a cut-off date.</li>
-        <li>School admission, which is decided by age on a fixed date in most countries.</li>
-        <li>Paediatric and geriatric medicine, where doses and screening intervals depend on age in months or days.</li>
-        <li>Legal thresholds: driving, voting, retirement, and the age limits on contracts and accounts.</li>
-        <li>Insurance and pension calculations, which use age at a specific date rather than today.</li>
-      </ul>
+      <p>Set the second date to anything: a future date to see how old you will be at an event, or a past one to check how old you were on a particular day.</p>
 
       <h2>Small print</h2>
-      <p>Everything is calculated in your own timezone from the dates you type, so a birthday does not shift because of a server somewhere else. If a date is in the future relative to the other one, the result is negative, which is the honest answer to &ldquo;how old was I then&rdquo;.</p>
+      <p>Dates only, no time of day, and everything is calculated in your own timezone, so a birthday does not shift because a server sits somewhere else. If the second date is earlier than the birth date, the result is shown as the interval between them, reversed.</p>
       <p class="updated">Last updated 31 December 2026.</p>
 
     </article>
@@ -218,6 +227,9 @@
       <a href="../age-calculator/">Age Calculator</a>
       <a href="../unit-converter/">Unit Converter</a>
       <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
     </nav>
   </div>
 </footer>

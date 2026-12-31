@@ -58,6 +58,8 @@
  ]
 }
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -101,8 +103,10 @@
     <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
     <article class="tool-body">
       <h2>What this converter does</h2>
-      <p>Pick a category, type a value and choose the unit you have. Every unit in that category is filled in at once, so you can read across rather than converting one pair at a time. Length, weight, temperature and area are covered, with both metric and imperial units, because most real conversions cross between the two.</p>
-      <p>The factors are the defined ones, not rounded approximations, so the results do not drift. A few of them:</p>
+      <p>Pick a category, type a value and choose the unit you have. Every unit in that category is filled in at once, so you can read across instead of converting one pair at a time. Length, weight, temperature and area are covered, with both metric and imperial units, because most real conversions cross between the two.</p>
+
+      <h2>The factors and where they come from</h2>
+      <p>The imperial units are defined against the metric ones by international agreement, so the factors are exact rather than approximate. These come from the SI Brochure published by the International Bureau of Weights and Measures and from the US National Institute of Standards and Technology's guide to SI units:</p>
       <table class="t">
         <thead><tr><th>Conversion</th><th>Exact value</th></tr></thead>
         <tbody>
@@ -116,22 +120,29 @@
           <tr><td>1 hectare</td><td>10,000 m&sup2;</td></tr>
         </tbody>
       </table>
-
-      <h2>Temperature is different</h2>
-      <p>Temperature scales do not share a zero, so they cannot be converted by multiplying. The formulas are:</p>
+      <p>Temperature is different, because the scales do not share a zero, so they cannot be converted by multiplying:</p>
       <div class="formula"><code>&deg;F = &deg;C &times; 9/5 + 32 &nbsp;&nbsp;|&nbsp;&nbsp; &deg;C = (&deg;F &minus; 32) &times; 5/9 &nbsp;&nbsp;|&nbsp;&nbsp; K = &deg;C + 273.15</code></div>
-      <p>This converter handles all three directions, which is why 0 &deg;C shows as 32 &deg;F and 273.15 K rather than 0.</p>
+
+      <h2>Who it is for</h2>
+      <p>Anyone working across two measurement systems: a recipe in ounces and a kitchen scale in grams, a running plan in miles and a watch in kilometres, a room measured in feet and a listing in square metres, a weather forecast in Fahrenheit and a thermostat in Celsius. Students, cooks, travellers, engineers and anyone reading a specification written in the other system.</p>
+
+      <h2>Worked examples</h2>
+      <ul>
+        <li>6 ft 1 in is 73 inches, and 73 &times; 2.54 = <strong>185.4 cm</strong></li>
+        <li>185 lb is 185 &times; 0.45359237 = <strong>83.9 kg</strong></li>
+        <li>100 &deg;F is (100 &minus; 32) &times; 5/9 = <strong>37.8 &deg;C</strong></li>
+        <li>1 acre is 4,046.86 m&sup2;, and 1 hectare is 10,000 m&sup2;, so a hectare is <strong>2.471 acres</strong></li>
+      </ul>
 
       <h2>How to read the result</h2>
-      <p>Large numbers are shown with thousands separators and two decimals; small numbers keep four significant digits so a millimetre does not collapse into zero. If you need more precision than that, the exact factor is in the table above and on the definition of each unit.</p>
+      <p>Large numbers are shown with thousands separators and two decimals; small numbers keep four significant digits so a millimetre does not collapse into zero. If you need more precision, the exact factor is in the table above.</p>
 
       <h2>Units people mix up</h2>
       <ul>
-        <li><strong>Pounds and kilograms</strong> are the most common conversion in the gym and the kitchen: 1 kg is 2.2046 lb, and 1 lb is 0.4536 kg.</li>
+        <li><strong>Pounds and kilograms</strong> are the most common conversion in the gym and the kitchen: 1 kg is 2.2046 lb.</li>
         <li><strong>Stone</strong> is still used for body weight in the UK and Ireland: 1 stone is 14 pounds.</li>
         <li><strong>Tonnes</strong> here means metric tonnes (1,000 kg). A US ton is 907.18 kg and a UK long ton is 1,016.05 kg.</li>
-        <li><strong>Hectares and acres</strong> are both land measures: 1 hectare is 2.471 acres, and 1 acre is about 4,047 m&sup2;.</li>
-        <li><strong>Fluid ounces and ounces</strong> are not the same thing at all: one measures volume, the other weight. Volume is not part of this converter yet.</li>
+        <li><strong>Fluid ounces and ounces</strong> are not the same thing: one measures volume, the other weight. Volume is not part of this converter yet.</li>
       </ul>
       <p class="updated">Last updated 31 December 2026.</p>
 
@@ -255,6 +266,9 @@
       <a href="../age-calculator/">Age Calculator</a>
       <a href="../unit-converter/">Unit Converter</a>
       <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
     </nav>
   </div>
 </footer>
