@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Age Calculator — Exact Age in Years, Months and Days</title>
+<meta name="description" content="Your exact age in years, months and days from a birth date, with total days, the weekday you were born and days until your next birthday.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/age-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Age Calculator — Exact Age in Years, Months and Days">
+<meta property="og:description" content="Your exact age in years, months and days from a birth date, with total days, the weekday you were born and days until your next birthday.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/age-calculator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Age Calculator — Exact Age in Years, Months and Days">
+<meta name="twitter:description" content="Your exact age in years, months and days from a birth date, with total days, the weekday you were born and days until your next birthday.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Age Calculator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/age-calculator/",
+ "description": "Your exact age in years, months and days from a birth date, with total days, the weekday you were born and days until your next birthday.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Age Calculator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/age-calculator/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Age Calculator</div>
+    <div class="tool-head">
+      <h1>Age Calculator</h1>
+      <p class="lede">Your exact age in years, months and days, the weekday you were born, and how long until your next birthday — for any date you choose.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="dob">Date of birth</label>
+          <input id="dob" type="date" value="2000-04-11" min="1900-01-01">
+        </div>
+        <div class="field">
+          <label class="label" for="asof">Age on this date</label>
+          <input id="asof" type="date">
+        </div>
+      </div>
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">Dates only &mdash; the time of day is not counted. Nothing you type leaves your device.</p>
+    </form>
+
+    <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator does</h2>
+      <p>It works out the exact interval between two dates as a person would say it: years, then months, then the days left over. It also gives the totals in days and months, the weekday you were born on, and how long until your next birthday.</p>
+      <p>The arithmetic is calendar arithmetic, not division. A year is counted only once the same month and day come round again, and months are counted with their real lengths, which is why a 31 January to 1 March gap is one month and one day rather than &ldquo;30 days&rdquo;. Leap days are handled by the calendar itself, so 29 February birthdays land on 1 March in ordinary years.</p>
+
+      <h2>How to read the result</h2>
+      <ul>
+        <li><strong>Years, months, days</strong> is the form most forms and officials want.</li>
+        <li><strong>Total days</strong> is the raw count since birth, useful for medical or statistical calculations.</li>
+        <li><strong>Next birthday</strong> tells you how many days are left and which weekday it falls on, plus the age you will turn.</li>
+        <li><strong>Born on</strong> gives the weekday of the birth date, which is often asked for in identity checks.</li>
+      </ul>
+      <p>You can set the second date to anything: a future date to see how old you will be at a wedding or a graduation, or a past date to check the age you were at a specific event.</p>
+
+      <h2>Where exact ages are used</h2>
+      <ul>
+        <li>Visa, passport and residency forms, which usually want years, months and days or the exact age on a cut-off date.</li>
+        <li>School admission, which is decided by age on a fixed date in most countries.</li>
+        <li>Paediatric and geriatric medicine, where doses and screening intervals depend on age in months or days.</li>
+        <li>Legal thresholds: driving, voting, retirement, and the age limits on contracts and accounts.</li>
+        <li>Insurance and pension calculations, which use age at a specific date rather than today.</li>
+      </ul>
+
+      <h2>Small print</h2>
+      <p>Everything is calculated in your own timezone from the dates you type, so a birthday does not shift because of a server somewhere else. If a date is in the future relative to the other one, the result is negative, which is the honest answer to &ldquo;how old was I then&rdquo;.</p>
+      <p class="updated">Last updated 31 December 2026.</p>
+
+    </article>
+    <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight and…</span></a></li>
+        <li><a href="../ideal-weight-calculator/">Ideal Weight Calculator<span>A healthy weight range for your height, with you…</span></a></li>
+        <li><a href="../unit-converter/">Unit Converter<span>Length, weight, temperature and area, converted…</span></a></li>
+        <li><a href="../percentage-calculator/">Percentage Calculator<span>Percent of a number, one number as a percent of…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  var dob = document.getElementById('dob');
+  var asof = document.getElementById('asof');
+  var today = new Date();
+  function iso(d) { return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+  asof.value = iso(today);
+  dob.max = iso(today);
+  function parse(s) {
+    if (!s) return null;
+    var p = s.split('-');
+    if (p.length !== 3) return null;
+    var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return isNaN(d.getTime()) ? null : d;
+  }
+  function diff(a, b) {
+    var y = b.getFullYear() - a.getFullYear();
+    var m = b.getMonth() - a.getMonth();
+    var d = b.getDate() - a.getDate();
+    if (d < 0) { m--; d += new Date(b.getFullYear(), b.getMonth(), 0).getDate(); }
+    if (m < 0) { y--; m += 12; }
+    return { y: y, m: m, d: d };
+  }
+  function birthdayIn(year, b) {
+    var d = new Date(year, b.getMonth(), b.getDate());
+    if (d.getMonth() !== b.getMonth()) d = new Date(year, b.getMonth() + 1, 1);
+    return d;
+  }
+  function longDate(d) {
+    return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  }
+  function weekday(d) { return d.toLocaleDateString('en-GB', { weekday: 'long' }); }
+  function calc() {
+    var b = parse(dob.value), a = parse(asof.value);
+    if (!b) { out.innerHTML = '<p class="cap">Pick a date of birth to begin.</p>'; return; }
+    if (!a) a = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    var forward = a >= b;
+    var r = diff(forward ? b : a, forward ? a : b);
+    var dayMs = 86400000;
+    var totalDays = Math.round(Math.abs(a - b) / dayMs);
+    var totalMonths = r.y * 12 + r.m;
+    var next = birthdayIn(a.getFullYear(), b);
+    if (next < a) next = birthdayIn(a.getFullYear() + 1, b);
+    var daysToNext = Math.round((next - a) / dayMs);
+    var turning = next.getFullYear() - b.getFullYear();
+    var html = '';
+    if (!forward) {
+      html += '<div class="big">' + r.y + ' years, ' + r.m + ' months, ' + r.d + ' days</div>';
+      html += '<p class="cap">The second date is before the birth date &mdash; that is the interval between them, reversed.</p>';
+    } else {
+      html += '<div class="big">' + r.y + ' years, ' + r.m + ' month' + (r.m === 1 ? '' : 's') + ', ' + r.d + ' day' + (r.d === 1 ? '' : 's') + '</div>';
+      html += '<p class="cap">Born ' + longDate(b) + ', a ' + weekday(b) + '.</p>';
+    }
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">Total days</div><div class="v">' + totalDays.toLocaleString('en-US') + '</div></div>';
+    html += '<div class="stat"><div class="k">Total months</div><div class="v">' + totalMonths.toLocaleString('en-US') + '</div></div>';
+    html += '<div class="stat"><div class="k">Total years</div><div class="v">' + r.y + '</div></div>';
+    if (forward) {
+      html += '<div class="stat"><div class="k">Next birthday</div><div class="v">' + (daysToNext === 0 ? 'Today' : 'In ' + daysToNext + ' days') + '</div></div>';
+      html += '<div class="stat"><div class="k">Turning</div><div class="v">' + turning + ' on ' + longDate(next) + '</div></div>';
+    }
+    html += '</div>';
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

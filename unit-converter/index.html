@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit Converter — Length, Weight, Temperature and Area</title>
+<meta name="description" content="Convert length, weight, temperature and area in every direction at once, with exact metric and imperial conversion factors.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/unit-converter/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Unit Converter — Length, Weight, Temperature and Area">
+<meta property="og:description" content="Convert length, weight, temperature and area in every direction at once, with exact metric and imperial conversion factors.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/unit-converter/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Unit Converter — Length, Weight, Temperature and Area">
+<meta name="twitter:description" content="Convert length, weight, temperature and area in every direction at once, with exact metric and imperial conversion factors.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Unit Converter",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/unit-converter/",
+ "description": "Convert length, weight, temperature and area in every direction at once, with exact metric and imperial conversion factors.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Unit Converter",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/unit-converter/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Unit Converter</div>
+    <div class="tool-head">
+      <h1>Unit Converter</h1>
+      <p class="lede">Type one value and read it in every unit at once: length, weight, temperature and area, metric and imperial.</p>
+    </div>
+    <form class="calc" id="conv" novalidate>
+      <div class="seg seg-tabs" role="group" aria-label="What to convert">
+        <input type="radio" name="cat" id="c-length" value="length" checked><label for="c-length">Length</label>
+        <input type="radio" name="cat" id="c-weight" value="weight"><label for="c-weight">Weight</label>
+        <input type="radio" name="cat" id="c-temp" value="temp"><label for="c-temp">Temperature</label>
+        <input type="radio" name="cat" id="c-area" value="area"><label for="c-area">Area</label>
+      </div>
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="cval">Value</label>
+          <input id="cval" type="number" step="any" inputmode="decimal" value="1">
+        </div>
+        <div class="field">
+          <label class="label" for="cfrom">From</label>
+          <select id="cfrom"></select>
+        </div>
+      </div>
+      <div class="result" id="cout" aria-live="polite"></div>
+      <p class="hint">Conversion factors are exact where the units are defined against each other. Nothing you type leaves your device.</p>
+    </form>
+
+    <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this converter does</h2>
+      <p>Pick a category, type a value and choose the unit you have. Every unit in that category is filled in at once, so you can read across rather than converting one pair at a time. Length, weight, temperature and area are covered, with both metric and imperial units, because most real conversions cross between the two.</p>
+      <p>The factors are the defined ones, not rounded approximations, so the results do not drift. A few of them:</p>
+      <table class="t">
+        <thead><tr><th>Conversion</th><th>Exact value</th></tr></thead>
+        <tbody>
+          <tr><td>1 inch</td><td>2.54 cm</td></tr>
+          <tr><td>1 foot</td><td>0.3048 m</td></tr>
+          <tr><td>1 mile</td><td>1.609344 km</td></tr>
+          <tr><td>1 pound</td><td>0.45359237 kg</td></tr>
+          <tr><td>1 ounce</td><td>28.349523125 g</td></tr>
+          <tr><td>1 stone</td><td>6.35029318 kg</td></tr>
+          <tr><td>1 acre</td><td>4,046.8564224 m&sup2;</td></tr>
+          <tr><td>1 hectare</td><td>10,000 m&sup2;</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Temperature is different</h2>
+      <p>Temperature scales do not share a zero, so they cannot be converted by multiplying. The formulas are:</p>
+      <div class="formula"><code>&deg;F = &deg;C &times; 9/5 + 32 &nbsp;&nbsp;|&nbsp;&nbsp; &deg;C = (&deg;F &minus; 32) &times; 5/9 &nbsp;&nbsp;|&nbsp;&nbsp; K = &deg;C + 273.15</code></div>
+      <p>This converter handles all three directions, which is why 0 &deg;C shows as 32 &deg;F and 273.15 K rather than 0.</p>
+
+      <h2>How to read the result</h2>
+      <p>Large numbers are shown with thousands separators and two decimals; small numbers keep four significant digits so a millimetre does not collapse into zero. If you need more precision than that, the exact factor is in the table above and on the definition of each unit.</p>
+
+      <h2>Units people mix up</h2>
+      <ul>
+        <li><strong>Pounds and kilograms</strong> are the most common conversion in the gym and the kitchen: 1 kg is 2.2046 lb, and 1 lb is 0.4536 kg.</li>
+        <li><strong>Stone</strong> is still used for body weight in the UK and Ireland: 1 stone is 14 pounds.</li>
+        <li><strong>Tonnes</strong> here means metric tonnes (1,000 kg). A US ton is 907.18 kg and a UK long ton is 1,016.05 kg.</li>
+        <li><strong>Hectares and acres</strong> are both land measures: 1 hectare is 2.471 acres, and 1 acre is about 4,047 m&sup2;.</li>
+        <li><strong>Fluid ounces and ounces</strong> are not the same thing at all: one measures volume, the other weight. Volume is not part of this converter yet.</li>
+      </ul>
+      <p class="updated">Last updated 31 December 2026.</p>
+
+    </article>
+    <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight and…</span></a></li>
+        <li><a href="../ideal-weight-calculator/">Ideal Weight Calculator<span>A healthy weight range for your height, with you…</span></a></li>
+        <li><a href="../age-calculator/">Age Calculator<span>Your exact age in years, months and days, plus d…</span></a></li>
+        <li><a href="../percentage-calculator/">Percentage Calculator<span>Percent of a number, one number as a percent of…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('conv');
+  var out = document.getElementById('cout');
+  var sel = document.getElementById('cfrom');
+  var valEl = document.getElementById('cval');
+  var CATS = {
+    length: [
+      ['Millimetres', 'mm', 0.001], ['Centimetres', 'cm', 0.01], ['Metres', 'm', 1],
+      ['Kilometres', 'km', 1000], ['Inches', 'in', 0.0254], ['Feet', 'ft', 0.3048],
+      ['Yards', 'yd', 0.9144], ['Miles', 'mi', 1609.344]
+    ],
+    weight: [
+      ['Milligrams', 'mg', 0.000001], ['Grams', 'g', 0.001], ['Kilograms', 'kg', 1],
+      ['Tonnes', 't', 1000], ['Ounces', 'oz', 0.028349523125], ['Pounds', 'lb', 0.45359237],
+      ['Stone', 'st', 6.35029318]
+    ],
+    area: [
+      ['Square millimetres', 'mm\u00b2', 0.000001], ['Square centimetres', 'cm\u00b2', 0.0001],
+      ['Square metres', 'm\u00b2', 1], ['Hectares', 'ha', 10000], ['Square kilometres', 'km\u00b2', 1000000],
+      ['Square feet', 'ft\u00b2', 0.09290304], ['Square yards', 'yd\u00b2', 0.83612736],
+      ['Acres', 'ac', 4046.8564224]
+    ],
+    temp: [['Celsius', '\u00b0C', 1], ['Fahrenheit', '\u00b0F', 1], ['Kelvin', 'K', 1]]
+  };
+  function currentCat() {
+    var e = document.querySelector('input[name="cat"]:checked');
+    return e ? e.value : 'length';
+  }
+  function fmt(n) {
+    if (!isFinite(n)) return '\u2014';
+    if (n === 0) return '0';
+    var a = Math.abs(n);
+    if (a >= 1000) return n.toLocaleString('en-US', { maximumFractionDigits: 2 });
+    if (a >= 1) return n.toLocaleString('en-US', { maximumFractionDigits: 4 });
+    return n.toLocaleString('en-US', { maximumSignificantDigits: 4 });
+  }
+  function toC(v, unit) {
+    if (unit === '\u00b0C') return v;
+    if (unit === '\u00b0F') return (v - 32) * 5 / 9;
+    return v - 273.15;
+  }
+  function fromC(c, unit) {
+    if (unit === '\u00b0C') return c;
+    if (unit === '\u00b0F') return c * 9 / 5 + 32;
+    return c + 273.15;
+  }
+  function fillSelect() {
+    var cat = currentCat();
+    var units = CATS[cat];
+    var keep = sel.value;
+    sel.innerHTML = '';
+    for (var i = 0; i < units.length; i++) {
+      var o = document.createElement('option');
+      o.value = units[i][1];
+      o.textContent = units[i][0] + ' (' + units[i][1] + ')';
+      sel.appendChild(o);
+    }
+    var found = false;
+    for (var j = 0; j < sel.options.length; j++) if (sel.options[j].value === keep) found = true;
+    if (found) sel.value = keep;
+  }
+  function render() {
+    var cat = currentCat();
+    var units = CATS[cat];
+    var v = parseFloat(valEl.value);
+    if (!isFinite(v)) { out.innerHTML = '<p class="cap">Type a value to convert.</p>'; return; }
+    var from = sel.value;
+    var html = '<ul class="conv-list">';
+    for (var i = 0; i < units.length; i++) {
+      var u = units[i];
+      var res;
+      if (cat === 'temp') {
+        res = fromC(toC(v, from), u[1]);
+      } else {
+        var base = v * units.find(function (x) { return x[1] === from; })[2];
+        res = base / u[2];
+      }
+      html += '<li><span class="u">' + u[0] + ' (' + u[1] + ')</span><span class="n">' + fmt(res) + '</span></li>';
+    }
+    html += '</ul>';
+    out.innerHTML = html;
+  }
+  var radios = document.querySelectorAll('input[name="cat"]');
+  for (var i = 0; i < radios.length; i++) {
+    radios[i].addEventListener('change', function () { fillSelect(); render(); });
+  }
+  sel.addEventListener('change', render);
+  valEl.addEventListener('input', render);
+  form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  fillSelect();
+  render();
+})();
+
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

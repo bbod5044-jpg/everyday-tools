@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bbod5044-jpg.github.io/everyday-tools/sitemap.xml

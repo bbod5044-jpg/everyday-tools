@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percentage Calculator — Percent Of, Change and Increase</title>
+<meta name="description" content="A percentage of a number, one number as a percent of another, percentage change, and adding or subtracting a percentage — all in one page.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/percentage-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Percentage Calculator — Percent Of, Change and Increase">
+<meta property="og:description" content="A percentage of a number, one number as a percent of another, percentage change, and adding or subtracting a percentage — all in one page.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/percentage-calculator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Percentage Calculator — Percent Of, Change and Increase">
+<meta name="twitter:description" content="A percentage of a number, one number as a percent of another, percentage change, and adding or subtracting a percentage — all in one page.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Percentage Calculator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/percentage-calculator/",
+ "description": "A percentage of a number, one number as a percent of another, percentage change, and adding or subtracting a percentage — all in one page.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Percentage Calculator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/percentage-calculator/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Percentage Calculator</div>
+    <div class="tool-head">
+      <h1>Percentage Calculator</h1>
+      <p class="lede">Four percentage questions in one page: a percent of a number, one number as a percent of another, change, and adding or subtracting a percentage.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="mini">
+        <h2>1. What is X% of Y?</h2>
+        <div class="grid2">
+          <div class="field">
+            <label class="label" for="p1x">Percentage</label>
+            <div class="input-wrap has-suffix"><input id="p1x" type="number" step="any" inputmode="decimal" value="15"><span class="suffix">%</span></div>
+          </div>
+          <div class="field">
+            <label class="label" for="p1y">Of this number</label>
+            <input id="p1y" type="number" step="any" inputmode="decimal" value="240">
+          </div>
+        </div>
+        <div class="result" id="o1" aria-live="polite"></div>
+      </div>
+
+      <div class="mini">
+        <h2>2. X is what percent of Y?</h2>
+        <div class="grid2">
+          <div class="field">
+            <label class="label" for="p2x">This number</label>
+            <input id="p2x" type="number" step="any" inputmode="decimal" value="36">
+          </div>
+          <div class="field">
+            <label class="label" for="p2y">Out of</label>
+            <input id="p2y" type="number" step="any" inputmode="decimal" value="240">
+          </div>
+        </div>
+        <div class="result" id="o2" aria-live="polite"></div>
+      </div>
+
+      <div class="mini">
+        <h2>3. Percentage change</h2>
+        <div class="grid2">
+          <div class="field">
+            <label class="label" for="p3a">From</label>
+            <input id="p3a" type="number" step="any" inputmode="decimal" value="240">
+          </div>
+          <div class="field">
+            <label class="label" for="p3b">To</label>
+            <input id="p3b" type="number" step="any" inputmode="decimal" value="300">
+          </div>
+        </div>
+        <div class="result" id="o3" aria-live="polite"></div>
+      </div>
+
+      <div class="mini">
+        <h2>4. Add or subtract a percentage</h2>
+        <div class="grid2">
+          <div class="field">
+            <label class="label" for="p4y">The number</label>
+            <input id="p4y" type="number" step="any" inputmode="decimal" value="240">
+          </div>
+          <div class="field">
+            <label class="label" for="p4x">Percentage</label>
+            <div class="input-wrap has-suffix"><input id="p4x" type="number" step="any" inputmode="decimal" value="15"><span class="suffix">%</span></div>
+          </div>
+        </div>
+        <div class="result" id="o4" aria-live="polite"></div>
+      </div>
+      <p class="hint">Every field recalculates as you type. Nothing you enter leaves your device.</p>
+    </form>
+
+    <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What a percentage is</h2>
+      <p>A percentage is a fraction with 100 on the bottom. 15% means 15 out of every 100, which is the same as 0.15. That single idea answers almost every percentage question, because the rest is deciding which number is the whole and which is the part.</p>
+      <p>The four boxes above cover the questions people actually ask.</p>
+
+      <h2>1. A percentage of a number</h2>
+      <div class="formula"><code>result = number &times; percentage &divide; 100</code></div>
+      <p>15% of 240 is 240 &times; 0.15 = <strong>36</strong>. This is the discount, the tax, the tip, the commission.</p>
+
+      <h2>2. One number as a percentage of another</h2>
+      <div class="formula"><code>percentage = part &divide; whole &times; 100</code></div>
+      <p>36 out of 240 is 36 &divide; 240 = 0.15, so <strong>15%</strong>. This is a test score, a completion rate, a share of a budget.</p>
+
+      <h2>3. Percentage change</h2>
+      <div class="formula"><code>change % = (new &minus; old) &divide; old &times; 100</code></div>
+      <p>240 to 300 is (300 &minus; 240) &divide; 240 = 0.25, so <strong>+25%</strong>. Note that the reverse trip is not 25%: 300 down to 240 is &minus;20%, because the starting point changed. That asymmetry is behind a lot of confused reporting about prices and pay.</p>
+
+      <h2>4. Adding or subtracting a percentage</h2>
+      <div class="formula"><code>increased = number &times; (1 + p/100) &nbsp;&nbsp;|&nbsp;&nbsp; decreased = number &times; (1 &minus; p/100)</code></div>
+      <p>240 plus 15% is 276; 240 minus 15% is 204. Both are shown, so you can read the one you need without retyping.</p>
+
+      <h2>Percentages that trip people up</h2>
+      <ul>
+        <li><strong>Percentage points are not percent.</strong> A rate moving from 4% to 6% has risen by 2 percentage points, but by 50% in relative terms. Both are correct; mixing them up is a classic error.</li>
+        <li><strong>Successive percentages do not add.</strong> A 10% rise followed by another 10% is 21%, not 20%, because the second one applies to the larger number.</li>
+        <li><strong>A discount then a further discount</strong> is never the sum. 20% off then 10% off the reduced price is 28% off in total.</li>
+        <li><strong>Reversing a percentage</strong> is not a matter of subtracting it. If a price after 20% VAT is 120, the price before VAT is 120 &divide; 1.2 = 100, not 96.</li>
+        <li><strong>&ldquo;Percent&rdquo; means per hundred, not per any other number.</strong> If 3 out of 12 fail, that is 25%, even though the group is not 100 people.</li>
+      </ul>
+
+      <h2>Where people use this</h2>
+      <p>Shop discounts and sales tax, tips, mortgage and loan rates, salary rises, grade percentages, profit margins, interest, and any report that compares two numbers of different sizes. Once the whole and the part are identified, the arithmetic above is all there is to it.</p>
+      <p class="updated">Last updated 31 December 2026.</p>
+
+    </article>
+    <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight and…</span></a></li>
+        <li><a href="../ideal-weight-calculator/">Ideal Weight Calculator<span>A healthy weight range for your height, with you…</span></a></li>
+        <li><a href="../age-calculator/">Age Calculator<span>Your exact age in years, months and days, plus d…</span></a></li>
+        <li><a href="../unit-converter/">Unit Converter<span>Length, weight, temperature and area, converted…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : null; }
+  function fmt(n) {
+    if (!isFinite(n)) return '\u2014';
+    var r = Math.round(n * 100) / 100;
+    return r.toLocaleString('en-US', { maximumFractionDigits: 2 });
+  }
+  function set(id, html) { document.getElementById(id).innerHTML = html; }
+  function calc() {
+    var x1 = num('p1x'), y1 = num('p1y');
+    if (x1 !== null && y1 !== null) {
+      set('o1', '<div class="big">' + fmt(y1 * x1 / 100) + '</div><p class="cap">' + fmt(x1) + '% of ' + fmt(y1) + '</p>');
+    } else set('o1', '');
+
+    var x2 = num('p2x'), y2 = num('p2y');
+    if (x2 !== null && y2 !== null && y2 !== 0) {
+      var pct = x2 / y2 * 100;
+      set('o2', '<div class="big">' + fmt(pct) + '%</div><p class="cap">' + fmt(x2) + ' is ' + fmt(pct) + '% of ' + fmt(y2) + '</p>');
+    } else set('o2', '');
+
+    var a = num('p3a'), b = num('p3b');
+    if (a !== null && b !== null && a !== 0) {
+      var ch = (b - a) / a * 100;
+      var word = ch > 0 ? 'An increase' : ch < 0 ? 'A decrease' : 'No change';
+      set('o3', '<div class="big">' + (ch > 0 ? '+' : '') + fmt(ch) + '%</div><p class="cap">' + (ch === 0 ? 'No change from ' + fmt(a) + ' to ' + fmt(b) : word + ' from ' + fmt(a) + ' to ' + fmt(b)) + '</p>');
+    } else set('o3', '');
+
+    var y4 = num('p4y'), x4 = num('p4x');
+    if (y4 !== null && x4 !== null) {
+      var up = y4 * (1 + x4 / 100), down = y4 * (1 - x4 / 100);
+      set('o4', '<div class="big">' + fmt(up) + ' <small>after +' + fmt(x4) + '%</small></div><p class="cap">' + fmt(y4) + ' increased by ' + fmt(x4) + '% is ' + fmt(up) + '; decreased by the same is ' + fmt(down) + '.</p>');
+    } else set('o4', '');
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

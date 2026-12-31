@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ideal Weight Calculator — Healthy Weight Range for Your Height</title>
+<meta name="description" content="The healthy weight range for your height from WHO BMI bands, with your BMI, a clinical ideal weight and how far you are from the range.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/ideal-weight-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Ideal Weight Calculator — Healthy Weight Range for Your Height">
+<meta property="og:description" content="The healthy weight range for your height from WHO BMI bands, with your BMI, a clinical ideal weight and how far you are from the range.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/ideal-weight-calculator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ideal Weight Calculator — Healthy Weight Range for Your Height">
+<meta name="twitter:description" content="The healthy weight range for your height from WHO BMI bands, with your BMI, a clinical ideal weight and how far you are from the range.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Ideal Weight Calculator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/ideal-weight-calculator/",
+ "description": "The healthy weight range for your height from WHO BMI bands, with your BMI, a clinical ideal weight and how far you are from the range.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Ideal Weight Calculator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/ideal-weight-calculator/"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Ideal Weight Calculator</div>
+    <div class="tool-head">
+      <h1>Ideal Weight Calculator</h1>
+      <p class="lede">The healthy weight range for your height, your BMI, and the clinical ideal weight — plus how far you are from the range if you enter your weight.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="field" role="group" aria-label="Sex">
+        <span class="label">Sex</span>
+        <div class="seg">
+          <input type="radio" name="sex" id="sex-m" value="male" checked>
+          <label for="sex-m">Male</label>
+          <input type="radio" name="sex" id="sex-f" value="female">
+          <label for="sex-f">Female</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="label-row">
+          <label class="label" for="hcm">Height</label>
+          <div class="seg seg-sm" role="group" aria-label="Height unit">
+            <input type="radio" name="hunit" id="h-unit-cm" value="cm" checked>
+            <label for="h-unit-cm">cm</label>
+            <input type="radio" name="hunit" id="h-unit-ft" value="ft">
+            <label for="h-unit-ft">ft / in</label>
+          </div>
+        </div>
+        <div data-hunit="cm">
+          <div class="input-wrap has-suffix">
+            <input id="hcm" type="number" inputmode="decimal" min="120" max="220" step="1" value="175">
+            <span class="suffix">cm</span>
+          </div>
+        </div>
+        <div data-hunit="ft" hidden>
+          <div class="row2">
+            <div class="input-wrap has-suffix">
+              <input id="hft" type="number" inputmode="numeric" min="3" max="7" step="1" value="5" aria-label="Height in feet">
+              <span class="suffix">ft</span>
+            </div>
+            <div class="input-wrap has-suffix">
+              <input id="hin" type="number" inputmode="numeric" min="0" max="11" step="1" value="9" aria-label="Height in inches">
+              <span class="suffix">in</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="label-row">
+          <label class="label" for="w">Your weight <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+          <div class="seg seg-sm" role="group" aria-label="Weight unit">
+            <input type="radio" name="wunit" id="w-unit-kg" value="kg" checked>
+            <label for="w-unit-kg">kg</label>
+            <input type="radio" name="wunit" id="w-unit-lb" value="lb">
+            <label for="w-unit-lb">lb</label>
+          </div>
+        </div>
+        <div class="input-wrap has-suffix">
+          <input id="w" type="number" inputmode="decimal" min="20" max="400" step="0.1" placeholder="Leave empty to skip BMI">
+          <span class="suffix" id="w-suffix">kg</span>
+        </div>
+      </div>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">BMI bands are a screening tool, not a diagnosis. Nothing you type leaves your device.</p>
+    </form>
+
+    <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator shows</h2>
+      <p>There is no single ideal weight for a height. There is a <strong>range</strong> where health risks are lowest for most people, and this page gives you that range from your height, using the body mass index bands published by the World Health Organization.</p>
+      <p>BMI is your weight in kilograms divided by your height in metres squared:</p>
+      <div class="formula"><code>BMI = weight(kg) &divide; height(m)&sup2;</code></div>
+      <p>Turn that around and a healthy BMI of 18.5 to 24.9 becomes a weight range: 18.5 &times; height&sup2; at the bottom, 24.9 &times; height&sup2; at the top.</p>
+      <p>You also get the <strong>Devine ideal weight</strong>, a formula from 1974 still used in medicine for drug dosing. It gives one number rather than a range: 50 kg for a man of 5 ft, plus 2.3 kg for every inch above that; 45.5 kg for a woman of 5 ft, plus the same 2.3 kg per inch. It is a clinical reference point, not a target you have to hit.</p>
+
+      <h2>How to read the result</h2>
+      <ul>
+        <li><strong>The range</strong> is where your weight can sit without raising BMI-related risk. For a 175 cm adult that is roughly 57 to 76 kg.</li>
+        <li><strong>The middle of the range</strong> is where most people of your height feel and function best, but being anywhere inside it is fine.</li>
+        <li><strong>Your BMI</strong> appears if you enter your current weight, together with the band it falls into and how far you are from the healthy range.</li>
+      </ul>
+
+      <h2>BMI bands for adults</h2>
+      <table class="t">
+        <thead><tr><th>BMI</th><th>Band</th></tr></thead>
+        <tbody>
+          <tr><td>Below 18.5</td><td>Underweight</td></tr>
+          <tr><td>18.5 &ndash; 24.9</td><td>Healthy weight</td></tr>
+          <tr><td>25.0 &ndash; 29.9</td><td>Overweight</td></tr>
+          <tr><td>30.0 &ndash; 34.9</td><td>Obesity, class I</td></tr>
+          <tr><td>35.0 &ndash; 39.9</td><td>Obesity, class II</td></tr>
+          <tr><td>40 and above</td><td>Obesity, class III</td></tr>
+        </tbody>
+      </table>
+      <p>Some health bodies use lower cut-offs for people of South Asian, Chinese and Japanese descent, where risk rises from a BMI of about 23. If that applies to you, treat the top of the range above as a little optimistic.</p>
+
+      <h2>Where BMI falls short</h2>
+      <p>BMI only knows your height and weight. It cannot tell muscle from fat, and it says nothing about where that fat sits, which matters more for health than the total. A lean, muscular person can read as overweight; a person with a normal BMI can still carry too much fat around the waist.</p>
+      <p>Waist circumference is the useful second number. Risk rises above 94 cm (37 in) for men and 80 cm (31.5 in) for women, and is substantially higher above 102 cm (40 in) and 88 cm (35 in).</p>
+      <p>BMI also does not apply to children and teenagers, who are assessed on growth percentiles, to pregnant women, or to people over about 65, where a slightly higher weight is often protective. Bodybuilders and athletes should ignore this page and use a body-composition measurement instead.</p>
+      <p class="updated">Last updated 31 December 2026. General information, not medical advice.</p>
+
+    </article>
+    <aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight and…</span></a></li>
+        <li><a href="../age-calculator/">Age Calculator<span>Your exact age in years, months and days, plus d…</span></a></li>
+        <li><a href="../unit-converter/">Unit Converter<span>Length, weight, temperature and area, converted…</span></a></li>
+        <li><a href="../percentage-calculator/">Percentage Calculator<span>Percent of a number, one number as a percent of…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : null; }
+  function radio(name) { var e = document.querySelector('input[name="' + name + '"]:checked'); return e ? e.value : null; }
+  function heightCm() {
+    if (radio('hunit') === 'cm') return num('hcm');
+    var ft = num('hft') || 0, inch = num('hin') || 0;
+    if (!ft && !inch) return null;
+    return (ft * 12 + inch) * 2.54;
+  }
+  function weightKg() {
+    var w = num('w'); if (w === null) return null;
+    return radio('wunit') === 'kg' ? w : w * 0.45359237;
+  }
+  function kg1(n) { return n.toFixed(1); }
+  function lb0(n) { return Math.round(n).toLocaleString('en-US'); }
+  function band(b) {
+    if (b < 18.5) return 'Underweight';
+    if (b < 25) return 'Healthy weight';
+    if (b < 30) return 'Overweight';
+    if (b < 35) return 'Obesity, class I';
+    if (b < 40) return 'Obesity, class II';
+    return 'Obesity, class III';
+  }
+  function calc() {
+    var h = heightCm();
+    if (!h || h < 120 || h > 220) {
+      out.innerHTML = '<p class="cap">Enter a height between 120 and 220 cm (3 ft 11 in to 7 ft 2 in).</p>';
+      return;
+    }
+    var lo = 18.5 * h * h / 10000, hi = 24.9 * h * h / 10000;
+    var inches = h / 2.54;
+    var devine = (radio('sex') === 'male' ? 50 : 45.5) + 2.3 * (inches - 60);
+    var w = weightKg();
+    var html = '';
+    html += '<div class="big">' + kg1(lo) + ' &ndash; ' + kg1(hi) + ' <small>kg</small></div>';
+    html += '<p class="cap">Healthy weight range for ' + Math.round(h) + ' cm (' + Math.floor(inches / 12) + ' ft ' + Math.round(inches % 12) + ' in)</p>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">In pounds</div><div class="v">' + lb0(lo * 2.2046226) + ' &ndash; ' + lb0(hi * 2.2046226) + ' lb</div></div>';
+    html += '<div class="stat"><div class="k">Ideal (Devine)</div><div class="v">' + kg1(devine) + ' kg</div></div>';
+    html += '<div class="stat"><div class="k">Middle of range</div><div class="v">' + kg1((lo + hi) / 2) + ' kg</div></div>';
+    if (w) {
+      var bmi = w / ((h / 100) * (h / 100));
+      html += '<div class="stat"><div class="k">Your BMI</div><div class="v">' + bmi.toFixed(1) + ' &middot; ' + band(bmi) + '</div></div>';
+      var diff = w < lo ? lo - w : (w > hi ? w - hi : 0);
+      html += '<div class="stat"><div class="k">' + (diff ? (w < lo ? 'To reach the range, gain' : 'To reach the range, lose') : 'Status') + '</div><div class="v">' + (diff ? kg1(diff) + ' kg' : 'Inside the range') + '</div></div>';
+    }
+    html += '</div>';
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  var hunits = document.querySelectorAll('input[name="hunit"]');
+  for (var i = 0; i < hunits.length; i++) {
+    hunits[i].addEventListener('change', function () {
+      var isCm = radio('hunit') === 'cm';
+      document.querySelector('[data-hunit="cm"]').hidden = !isCm;
+      document.querySelector('[data-hunit="ft"]').hidden = isCm;
+    });
+  }
+  var wunits = document.querySelectorAll('input[name="wunit"]');
+  for (var j = 0; j < wunits.length; j++) {
+    wunits[j].addEventListener('change', function () {
+      document.getElementById('w-suffix').textContent = radio('wunit') === 'kg' ? 'kg' : 'lb';
+    });
+  }
+  calc();
+})();
+
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
