@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time Zone Converter — Compare Any Two Cities</title>
+<meta name="description" content="Convert a date and time from one time zone to another, with daylight saving handled and the hour difference spelled out.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/time-zone-converter/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Time Zone Converter — Compare Any Two Cities">
+<meta property="og:description" content="Convert a date and time from one time zone to another, with daylight saving handled and the hour difference spelled out.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/time-zone-converter/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Time Zone Converter — Compare Any Two Cities">
+<meta name="twitter:description" content="Convert a date and time from one time zone to another, with daylight saving handled and the hour difference spelled out.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Time Zone Converter",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/time-zone-converter/",
+ "description": "Convert a date and time from one time zone to another, with daylight saving handled and the hour difference spelled out.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Time Zone Converter",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/time-zone-converter/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Time Zone Converter</div>
+    <div class="tool-head">
+      <h1>Time Zone Converter</h1>
+      <p class="lede">A date and time in one place, converted to another, with daylight saving taken into account rather than assumed.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="date">Date</label>
+          <input id="date" type="date" value="2027-01-15">
+        </div>
+        <div class="field">
+          <label class="label" for="time">Time</label>
+          <input id="time" type="time" value="09:00">
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="from">From</label>
+          <select id="from"></select>
+        </div>
+        <div class="field">
+          <label class="label" for="to">To</label>
+          <select id="to"></select>
+        </div>
+      </div>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">Uses your browser's own time zone data, including daylight saving. Nothing you type leaves your device.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>You give it a date, a time and the place that time belongs to. It tells you what the clock will say in another place at that same moment, plus the hour difference and each zone's offset from UTC. It also lists the same moment in a few other cities, which is usually what you actually need when arranging a call.</p>
+      <p>The point of it is daylight saving. Plenty of converters add a fixed number of hours, which is wrong for about eight months of the year in most of Europe and North America.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>Time zone conversion is not arithmetic on clocks; it is arithmetic on instants. The safe method, and the one this page uses, is:</p>
+      <div class="formula"><code>1. read the wall time as if it were UTC<br>2. subtract the from-zone's offset at that instant &rarr; the true instant<br>3. format that instant in the to-zone</code></div>
+      <p>The offsets themselves come from the IANA time zone database, the shared list of every zone's rules and their historical changes, which is what your browser carries and what this page reads through the standard <code>Intl.DateTimeFormat</code> API. That is why the answer changes correctly when a country moves its clocks: the rule lives in the database, not in this page.</p>
+      <p>Egypt is a good example of why that matters. It dropped daylight saving in 2015, brought it back in 2023, and now runs UTC+2 in winter and UTC+3 in summer.</p>
+
+      <h2>Who it is for</h2>
+      <p>Anyone scheduling a call across countries, checking a flight arrival, working out when a market opens, or trying to catch a relative before they go to bed. It is also the honest answer to "is it too late to call Dubai" at eleven at night.</p>
+      <p>It is not a meeting planner: it converts one moment, it does not find a slot that suits five cities. It does not know about a country changing its rules next year if your browser's data has not been updated, and it does not handle the handful of zones with unusual offsets of 30 or 45 minutes beyond the standard list here.</p>
+
+      <h2>A worked example</h2>
+      <p>9:00 in the morning in Cairo, converted to New York, on two different dates.</p>
+      <ul>
+        <li>15 January 2027: Cairo is UTC+2, so 09:00 is 07:00 UTC. New York is on standard time, UTC&minus;5, so it is <strong>02:00 the same day</strong></li>
+        <li>15 July 2027: Cairo is on summer time, UTC+3, so 09:00 is 06:00 UTC. New York is on daylight time, UTC&minus;4, so it is <strong>02:00 the same day</strong></li>
+      </ul>
+      <p>Both answers are 02:00, because both countries moved their clocks and the seven-hour gap survived. Change one end only, though, and the answer moves: the same 09:00 in Cairo on 15 March 2027, when Egypt has not yet switched but the United States has, is 03:00 in New York. That one-hour difference is exactly what a converter that adds a fixed offset gets wrong.</p>
+
+      <h2>How to read the result</h2>
+      <p>The large figure is the local clock time in the destination. Under it is the full date, because crossing enough zones moves you to the next day or back one. The difference line is the number of hours to add or subtract, and the offsets line shows each zone's position against UTC, which is the part that changes with the seasons.</p>
+      <p>When you are booking something, check the date as carefully as the time. A call at 22:00 in Los Angeles is the next morning in Cairo, and that is the mistake people actually make.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>Zone rules change, sometimes at short notice, and the database in an old browser can be out of date. If a country has just abolished or introduced daylight saving, the answer here may lag by one release.</p>
+      <p>Some places are not really described by their zone: a country can have one official zone but a region that keeps a different clock, and businesses sometimes publish times in a zone they do not physically sit in. And this page converts a moment; it cannot tell you whether that moment is a sensible time for the person you are calling, which is a question about their day rather than their clock.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../age-calculator/">Age Calculator<span>Your exact age in years, months and days,…</span></a></li>
+        <li><a href="../date-difference-calculator/">Date Difference Calculator<span>The days, weeks and weekdays between two…</span></a></li>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+        <li><a href="../ideal-weight-calculator/">Ideal Weight Calculator<span>A healthy weight range for your height, with…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var ZONES = [
+    ['UTC', 'UTC'], ['Africa/Cairo', 'Cairo'], ['Africa/Lagos', 'Lagos'], ['Africa/Nairobi', 'Nairobi'],
+    ['Africa/Johannesburg', 'Johannesburg'], ['Europe/London', 'London'], ['Europe/Dublin', 'Dublin'],
+    ['Europe/Paris', 'Paris'], ['Europe/Berlin', 'Berlin'], ['Europe/Madrid', 'Madrid'], ['Europe/Rome', 'Rome'],
+    ['Europe/Athens', 'Athens'], ['Europe/Istanbul', 'Istanbul'], ['Europe/Moscow', 'Moscow'],
+    ['Asia/Dubai', 'Dubai'], ['Asia/Riyadh', 'Riyadh'], ['Asia/Karachi', 'Karachi'], ['Asia/Kolkata', 'Mumbai, Delhi'],
+    ['Asia/Dhaka', 'Dhaka'], ['Asia/Bangkok', 'Bangkok'], ['Asia/Jakarta', 'Jakarta'], ['Asia/Shanghai', 'Shanghai'],
+    ['Asia/Hong_Kong', 'Hong Kong'], ['Asia/Singapore', 'Singapore'], ['Asia/Tokyo', 'Tokyo'], ['Asia/Seoul', 'Seoul'],
+    ['Australia/Perth', 'Perth'], ['Australia/Sydney', 'Sydney'], ['Pacific/Auckland', 'Auckland'],
+    ['America/Sao_Paulo', 'Sao Paulo'], ['America/Argentina/Buenos_Aires', 'Buenos Aires'], ['America/Bogota', 'Bogota'],
+    ['America/New_York', 'New York'], ['America/Toronto', 'Toronto'], ['America/Chicago', 'Chicago'],
+    ['America/Denver', 'Denver'], ['America/Los_Angeles', 'Los Angeles'], ['America/Mexico_City', 'Mexico City']
+  ];
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  var fromSel = document.getElementById('from'), toSel = document.getElementById('to');
+  var device = 'UTC';
+  try { device = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'; } catch (e) {}
+  var known = {};
+  for (var i = 0; i < ZONES.length; i++) {
+    known[ZONES[i][0]] = true;
+    var o = document.createElement('option');
+    o.value = ZONES[i][0];
+    o.textContent = ZONES[i][1] + ' (' + ZONES[i][0] + ')';
+    fromSel.appendChild(o);
+    toSel.appendChild(o.cloneNode(true));
+  }
+  fromSel.value = known[device] ? device : 'UTC';
+  toSel.value = 'America/New_York';
+
+  function parts(zone, date) {
+    var dtf = new Intl.DateTimeFormat('en-US', { timeZone: zone, hour12: false, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    var p = {};
+    var arr = dtf.formatToParts(date);
+    for (var i = 0; i < arr.length; i++) p[arr[i].type] = arr[i].value;
+    return p;
+  }
+  function offsetMs(zone, date) {
+    var p = parts(zone, date);
+    var asUTC = Date.UTC(parseInt(p.year, 10), parseInt(p.month, 10) - 1, parseInt(p.day, 10), parseInt(p.hour, 10) % 24, parseInt(p.minute, 10), parseInt(p.second, 10));
+    return asUTC - date.getTime();
+  }
+  function toInstant(zone, y, mo, d, h, mi) {
+    var guess = Date.UTC(y, mo - 1, d, h, mi, 0);
+    var off = offsetMs(zone, new Date(guess));
+    var t = guess - off;
+    off = offsetMs(zone, new Date(t));
+    return guess - off;
+  }
+  function offLabel(ms) {
+    var total = Math.round(ms / 60000);
+    var sign = total < 0 ? '-' : '+';
+    total = Math.abs(total);
+    var h = Math.floor(total / 60), m = total % 60;
+    return 'UTC' + sign + h + (m ? ':' + (m < 10 ? '0' + m : m) : '');
+  }
+  function fmt(zone, date) {
+    return new Intl.DateTimeFormat('en-GB', { timeZone: zone, weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(date);
+  }
+  function timeOnly(zone, date) {
+    return new Intl.DateTimeFormat('en-GB', { timeZone: zone, hour: '2-digit', minute: '2-digit', hour12: false }).format(date);
+  }
+  function calc() {
+    var dv = document.getElementById('date').value, tv = document.getElementById('time').value || '09:00';
+    if (!dv) { out.innerHTML = '<p class="cap">Pick a date to convert.</p>'; return; }
+    var dp = dv.split('-'), tp = tv.split(':');
+    var instant = toInstant(fromSel.value, parseInt(dp[0], 10), parseInt(dp[1], 10), parseInt(dp[2], 10), parseInt(tp[0], 10), parseInt(tp[1], 10));
+    var date = new Date(instant);
+    var diff = (offsetMs(toSel.value, date) - offsetMs(fromSel.value, date)) / 3600000;
+    var html = '';
+    html += '<div class="big">' + timeOnly(toSel.value, date) + '</div>';
+    html += '<p class="cap">' + fmt(toSel.value, date) + ' in ' + toSel.options[toSel.selectedIndex].text + '.</p>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">From</div><div class="v">' + fmt(fromSel.value, date) + '</div></div>';
+    html += '<div class="stat"><div class="k">Difference</div><div class="v">' + (diff >= 0 ? '+' : '') + diff + ' hours</div></div>';
+    html += '<div class="stat"><div class="k">Offsets</div><div class="v">' + offLabel(offsetMs(fromSel.value, date)) + ' / ' + offLabel(offsetMs(toSel.value, date)) + '</div></div>';
+    html += '</div>';
+    var extras = ['UTC', 'Europe/London', 'Asia/Dubai', 'Asia/Tokyo', 'America/Los_Angeles'];
+    html += '<ul class="conv-list">';
+    for (var i = 0; i < extras.length; i++) {
+      if (extras[i] === fromSel.value || extras[i] === toSel.value) continue;
+      html += '<li><span class="u">' + extras[i].replace('_', ' ') + '</span><span class="n">' + timeOnly(extras[i], date) + '</span></li>';
+    }
+    html += '</ul>';
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../date-difference-calculator/">Date Difference Calculator</a>
+      <a href="../time-zone-converter/">Time Zone Converter</a>
+      <a href="../word-counter/">Word Counter</a>
+      <a href="../random-number-generator/">Random Number Generator</a>
+      <a href="../password-generator/">Password Generator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

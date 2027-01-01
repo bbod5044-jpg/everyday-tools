@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Random Number Generator — Unbiased Picks from Any Range</title>
+<meta name="description" content="Generate random whole numbers in any range, one or many, with repeats or without, using the browser's cryptographic random source.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/random-number-generator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Random Number Generator — Unbiased Picks from Any Range">
+<meta property="og:description" content="Generate random whole numbers in any range, one or many, with repeats or without, using the browser's cryptographic random source.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/random-number-generator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Random Number Generator — Unbiased Picks from Any Range">
+<meta name="twitter:description" content="Generate random whole numbers in any range, one or many, with repeats or without, using the browser's cryptographic random source.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Random Number Generator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/random-number-generator/",
+ "description": "Generate random whole numbers in any range, one or many, with repeats or without, using the browser's cryptographic random source.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Random Number Generator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/random-number-generator/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Random Number Generator</div>
+    <div class="tool-head">
+      <h1>Random Number Generator</h1>
+      <p class="lede">Whole numbers in whatever range you set, one or a hundred, with or without repeats, drawn from the browser's cryptographic random source rather than a pattern.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="min">Smallest</label>
+          <div class="input-wrap">
+            <input id="min" type="number" inputmode="numeric" step="1" value="1">
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="max">Largest</label>
+          <div class="input-wrap">
+            <input id="max" type="number" inputmode="numeric" step="1" value="100">
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="label" for="count">How many numbers</label>
+        <div class="input-wrap has-suffix">
+          <input id="count" type="number" inputmode="numeric" min="1" max="200" step="1" value="6">
+          <span class="suffix">numbers</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label">Options</span>
+        <div class="checks">
+          <label><input type="checkbox" id="unique"> No repeats</label>
+          <label><input type="checkbox" id="sorted"> Sort from smallest to largest</label>
+        </div>
+      </div>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">Drawn with the browser's cryptographic random generator. Nothing you type leaves your device.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>Whole numbers in a range you choose, drawn so that every number in that range has the same chance. Ask for one and you get one; ask for six and you get six. You can forbid repeats, which turns it into a lottery draw, or sort the result, which is useful when you want a set of ticket numbers rather than the order they came out in.</p>
+      <p>Every press of a key or change of a field draws again, so if you want a fresh set, nudge any number.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>The generator uses <code>crypto.getRandomValues</code>, the Web Crypto API's random source, which the browser fills from the operating system's entropy pool. It is the same source used for encryption keys, and unlike <code>Math.random</code> it is not designed to be fast and predictable.</p>
+      <div class="formula"><code>n = lo + (random &times; (hi &minus; lo + 1))</code><br><span style="font-size:13px;color:var(--muted)">with a rejection step so the range divides evenly into the random space</span></div>
+      <p>That rejection step matters more than it looks. A naive generator takes a large random number and takes it modulo the range size, which quietly makes the first few values slightly more likely whenever the range does not divide evenly into 2<sup>32</sup>. Discarding those values, as this page does, removes the bias. It is the same fix the Web Crypto specification recommends.</p>
+      <p>Drawing without repeats is a shuffled-pool draw: pick a random position, remove that number, repeat. It is the physical equivalent of pulling names out of a hat and not putting them back.</p>
+
+      <h2>Who it is for</h2>
+      <p>Picking a winner for a giveaway, choosing a seat or a team, drawing lottery-style numbers, sampling rows for a check, deciding who pays for coffee, or generating test data for a spreadsheet. It is also handy when you need a number you cannot be accused of choosing yourself.</p>
+      <p>It is not a certified lottery machine. For anything where money or a legal result depends on the draw, the process and its audit matter as much as the arithmetic, and a browser page cannot provide that. It also is not a statistical sampling tool: it draws uniformly, it does not stratify, weight or avoid duplicates across several separate draws.</p>
+
+      <h2>A worked example</h2>
+      <p>Six numbers from 1 to 49, no repeats, sorted, is a lottery ticket.</p>
+      <ul>
+        <li>The first draw is uniform over 49 values; say it picks 33</li>
+        <li>33 leaves the pool, so the second draw is uniform over 48 values, and so on</li>
+        <li>The chance of any particular set of six is 1 in (49 &times; 48 &times; 47 &times; 46 &times; 45 &times; 44) &divide; 720, which is 1 in 13,983,816</li>
+        <li>Six draws with repeats allowed would instead give 49<sup>6</sup> = 13,841,287,201 possible sequences, because order would matter and duplicates would be possible</li>
+      </ul>
+      <p>That difference between 13.9 million and 13.8 billion is the difference between "no repeats" being on and off, and it is the reason a lottery ticket is six distinct numbers.</p>
+
+      <h2>How to read the result</h2>
+      <p>The big figure is the first number drawn, in draw order. The list below is the full set. If you turned sorting on, the order is no longer the draw order and the first figure is simply the smallest.</p>
+      <p>Small samples look unrandom. Six draws from 1 to 49 will often contain two numbers next to each other, and a run of three odd numbers is completely ordinary. That is what randomness looks like; it does not look evenly spread.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>Randomness from a computer is only as good as the machine and the browser. This is strong enough for a raffle, not for cryptography you are designing yourself. Someone who can run code in the same page can also read the result, so it is not a secret draw.</p>
+      <p>And a fair draw is not a fair process. If the same person both enters the names and presses the button, the audit trail is a screenshot. For anything that matters to other people, draw in front of them or use a service that publishes a verifiable seed.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../percentage-calculator/">Percentage Calculator<span>Percent of a number, one number as a percent…</span></a></li>
+        <li><a href="../word-counter/">Word Counter<span>Words, characters, sentences and reading…</span></a></li>
+        <li><a href="../password-generator/">Password Generator<span>Strong random passwords with the entropy…</span></a></li>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? Math.round(v) : null; }
+  function randInt(n) {
+    var buf = new Uint32Array(1);
+    var limit = Math.floor(4294967296 / n) * n;
+    var x;
+    do { crypto.getRandomValues(buf); x = buf[0]; } while (x >= limit);
+    return x % n;
+  }
+  function draw(lo, hi, count, unique, sorted) {
+    var span = hi - lo + 1;
+    var res = [];
+    if (unique) {
+      if (count > span) return null;
+      var pool = [];
+      for (var i = 0; i < span; i++) pool.push(lo + i);
+      for (var j = 0; j < count; j++) {
+        var k = randInt(pool.length);
+        res.push(pool[k]);
+        pool.splice(k, 1);
+      }
+    } else {
+      for (var m = 0; m < count; m++) res.push(lo + randInt(span));
+    }
+    if (sorted) res.sort(function (a, b) { return a - b; });
+    return res;
+  }
+  function calc() {
+    var lo = num('min'), hi = num('max'), count = num('count');
+    var unique = document.getElementById('unique').checked;
+    var sorted = document.getElementById('sorted').checked;
+    if (lo === null || hi === null || count === null || count < 1 || count > 200) {
+      out.innerHTML = '<p class="cap">Enter a range and how many numbers you want.</p>';
+      return;
+    }
+    if (hi < lo) { var t = lo; lo = hi; hi = t; }
+    var res = draw(lo, hi, count, unique, sorted);
+    if (!res) {
+      out.innerHTML = '<p class="cap">There are only ' + (hi - lo + 1) + ' different numbers between ' + lo + ' and ' + hi + ', so ' + count + ' without repeats is impossible. Widen the range or turn off "no repeats".</p>';
+      return;
+    }
+    var sum = 0;
+    for (var i = 0; i < res.length; i++) sum += res[i];
+    var html = '';
+    html += '<div class="big">' + res[0] + '</div>';
+    html += '<p class="cap">' + (res.length > 1 ? 'The first of ' + res.length + ' numbers drawn from ' + lo + ' to ' + hi + '.' : 'Drawn from ' + lo + ' to ' + hi + '.') + '</p>';
+    html += '<ul class="out-list">';
+    for (var j = 0; j < res.length; j++) html += '<li><span>' + res[j] + '</span></li>';
+    html += '</ul>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">Smallest drawn</div><div class="v">' + Math.min.apply(null, res) + '</div></div>';
+    html += '<div class="stat"><div class="k">Largest drawn</div><div class="v">' + Math.max.apply(null, res) + '</div></div>';
+    html += '<div class="stat"><div class="k">Average</div><div class="v">' + (sum / res.length).toFixed(1) + '</div></div>';
+    html += '</div>';
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../date-difference-calculator/">Date Difference Calculator</a>
+      <a href="../time-zone-converter/">Time Zone Converter</a>
+      <a href="../word-counter/">Word Counter</a>
+      <a href="../random-number-generator/">Random Number Generator</a>
+      <a href="../password-generator/">Password Generator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

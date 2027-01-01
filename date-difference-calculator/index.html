@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Date Difference Calculator — Days Between Two Dates</title>
+<meta name="description" content="Count the days, weeks, months and business days between two dates, with the arithmetic explained so you can check it.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/date-difference-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Date Difference Calculator — Days Between Two Dates">
+<meta property="og:description" content="Count the days, weeks, months and business days between two dates, with the arithmetic explained so you can check it.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/date-difference-calculator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Date Difference Calculator — Days Between Two Dates">
+<meta name="twitter:description" content="Count the days, weeks, months and business days between two dates, with the arithmetic explained so you can check it.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Date Difference Calculator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/date-difference-calculator/",
+ "description": "Count the days, weeks, months and business days between two dates, with the arithmetic explained so you can check it.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Date Difference Calculator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/date-difference-calculator/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Date Difference Calculator</div>
+    <div class="tool-head">
+      <h1>Date Difference Calculator</h1>
+      <p class="lede">The exact gap between two dates in years, months, days, weeks and working days, counted the way a calendar does rather than a spreadsheet.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="start">From</label>
+          <input id="start" type="date" value="2027-03-12">
+        </div>
+        <div class="field">
+          <label class="label" for="end">To</label>
+          <input id="end" type="date" value="2027-11-05">
+        </div>
+      </div>
+      <p class="hint">Working days are Monday to Friday. Public holidays are not subtracted, because they differ by country.</p>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">The end date is counted, the start date is not. Nothing you type leaves your device.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>How long it is between two dates, in the ways people actually ask for it: the total number of days, the same gap expressed in weeks and days, the calendar version in years, months and days, and the number of Monday-to-Friday working days in between.</p>
+      <p>The start date is not counted and the end date is. That is the convention that makes a hotel stay work: arrive on the 12th, leave on the 19th, seven nights. If you need the other convention, add one to the total.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>There is no single formula, which is why date questions go wrong. The total in days is a subtraction between two points on the Gregorian calendar:</p>
+      <div class="formula"><code>days = (end &minus; start) &divide; 86,400,000</code><br><span style="font-size:13px;color:var(--muted)">both dates converted to milliseconds since 1 January 1970 UTC</span></div>
+      <p>The years, months and days figure is borrowed subtraction, the method taught in primary school. Take the day difference; if it is negative, borrow the number of days in the month before the end date, and take one off the month count; if the month difference is then negative, borrow twelve months and take one off the year count. This page does it in UTC on purpose, so a daylight-saving change in your own timezone cannot add or remove an hour and shift the count by a day.</p>
+      <p>Working days are counted one at a time, skipping Saturday and Sunday. Public holidays are not subtracted, because they are not universal: 6 January is a holiday in parts of Europe and a working day in Egypt, and the same is true of almost every date in the list.</p>
+
+      <h2>Who it is for</h2>
+      <p>Anyone working out notice periods, project deadlines, visa and passport validity windows, refund windows, pregnancy weeks, contract terms, or how many working days are left before a launch. It is also the fastest way to answer "how long ago was that" without counting on your fingers.</p>
+      <p>It is not a business-day calculator for a specific country, since it knows nothing about your public holidays. It does not handle Hebrew, Hijri or Coptic calendars, which count differently and need their own conversion. And it is not a duration calculator: it measures whole calendar days, so it will not tell you how many hours and minutes lie between two timestamps.</p>
+
+      <h2>A worked example</h2>
+      <p>From 12 March 2027 to 5 November 2027.</p>
+      <ul>
+        <li>Days left in March: 19; April 30; May 31; June 30; July 31; August 31; September 30; October 31; plus 5 in November</li>
+        <li>19 + 30 + 31 + 30 + 31 + 31 + 30 + 31 + 5 = <strong>238 days</strong></li>
+        <li>238 &divide; 7 = <strong>34 weeks exactly</strong>, so 34 &times; 5 = <strong>170 working days</strong> and 68 weekend days</li>
+        <li>In calendar terms: 12 March plus 7 months is 12 October, plus 24 days is 5 November, so <strong>7 months and 24 days</strong></li>
+      </ul>
+      <p>The 34 weeks being exact is a coincidence, and it is a good check: 238 days divided by 7 leaves no remainder, and the start date falls on a Friday, so the count of working days lands on a round 170.</p>
+
+      <h2>How to read the result</h2>
+      <p>Use total days for anything legal or financial, because it is unambiguous. Use years, months and days when a human is going to read it. Use working days for deadlines that only move on business days, and remember to take off the holidays your own country observes.</p>
+      <p>If the second date is earlier than the first, the page still gives a sensible answer and says so. That matters more than it sounds: spreadsheets quietly return a negative number and then a formula somewhere downstream breaks.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>Month arithmetic has genuine ambiguity at the end of a month. From 31 January to 28 February is one month by the borrowing method and 28 days by counting; both answers are right in their own frame. This page follows the borrowing convention, which is what most contracts and HR systems use.</p>
+      <p>Leap years are handled, but leap seconds are not, and neither are calendar reforms before 1582. Time zones matter for the boundary case: if the two dates are timestamps rather than dates, the answer depends on which zone you read them in, and a page that only asks for dates cannot know that.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../age-calculator/">Age Calculator<span>Your exact age in years, months and days,…</span></a></li>
+        <li><a href="../time-zone-converter/">Time Zone Converter<span>A time in one zone converted to another, with…</span></a></li>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+        <li><a href="../ideal-weight-calculator/">Ideal Weight Calculator<span>A healthy weight range for your height, with…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  function parse(id) {
+    var v = document.getElementById(id).value;
+    if (!v) return null;
+    var p = v.split('-');
+    if (p.length !== 3) return null;
+    return Date.UTC(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10));
+  }
+  var DAY = 86400000;
+  function calc() {
+    var a = parse('start'), b = parse('end');
+    if (a === null || b === null) {
+      out.innerHTML = '<p class="cap">Pick both dates to see the difference.</p>';
+      return;
+    }
+    var sign = 1;
+    if (b < a) { var t = a; a = b; b = t; sign = -1; }
+    var totalDays = Math.round((b - a) / DAY);
+    var da = new Date(a), db = new Date(b);
+    var y = db.getUTCFullYear() - da.getUTCFullYear();
+    var m = db.getUTCMonth() - da.getUTCMonth();
+    var d = db.getUTCDate() - da.getUTCDate();
+    if (d < 0) {
+      m--;
+      var pm = new Date(Date.UTC(db.getUTCFullYear(), db.getUTCMonth(), 0)).getUTCDate();
+      d += pm;
+    }
+    if (m < 0) { y--; m += 12; }
+    var work = 0;
+    for (var i = 1; i <= totalDays; i++) {
+      var wd = new Date(a + i * DAY).getUTCDay();
+      if (wd !== 0 && wd !== 6) work++;
+    }
+    var weeks = Math.floor(totalDays / 7), rem = totalDays % 7;
+    var html = '';
+    html += '<div class="big">' + totalDays + ' <small>days</small></div>';
+    var bits = [];
+    if (y) bits.push(y + (y === 1 ? ' year' : ' years'));
+    if (m) bits.push(m + (m === 1 ? ' month' : ' months'));
+    if (d || !bits.length) bits.push(d + (d === 1 ? ' day' : ' days'));
+    var spoken = bits.length > 1 ? bits.slice(0, -1).join(', ') + ' and ' + bits[bits.length - 1] : bits[0];
+    html += '<p class="cap">' + (sign < 0 ? 'The second date is earlier, so the gap is shown the other way round. ' : '') + 'That is ' + spoken + '.</p>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">Weeks</div><div class="v">' + weeks + 'w ' + rem + 'd</div></div>';
+    html += '<div class="stat"><div class="k">Working days</div><div class="v">' + work + '</div></div>';
+    html += '<div class="stat"><div class="k">Weekend days</div><div class="v">' + (totalDays - work) + '</div></div>';
+    html += '<div class="stat"><div class="k">In years, months, days</div><div class="v">' + y + 'y ' + m + 'm ' + d + 'd</div></div>';
+    html += '</div>';
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../date-difference-calculator/">Date Difference Calculator</a>
+      <a href="../time-zone-converter/">Time Zone Converter</a>
+      <a href="../word-counter/">Word Counter</a>
+      <a href="../random-number-generator/">Random Number Generator</a>
+      <a href="../password-generator/">Password Generator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

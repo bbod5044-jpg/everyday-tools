@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Counter — Words, Characters and Reading Time</title>
+<meta name="description" content="Count words, characters, sentences and paragraphs as you type, with a reading and speaking time estimate and no text ever sent anywhere.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/word-counter/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Word Counter — Words, Characters and Reading Time">
+<meta property="og:description" content="Count words, characters, sentences and paragraphs as you type, with a reading and speaking time estimate and no text ever sent anywhere.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/word-counter/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Word Counter — Words, Characters and Reading Time">
+<meta name="twitter:description" content="Count words, characters, sentences and paragraphs as you type, with a reading and speaking time estimate and no text ever sent anywhere.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Word Counter",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/word-counter/",
+ "description": "Count words, characters, sentences and paragraphs as you type, with a reading and speaking time estimate and no text ever sent anywhere.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Word Counter",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/word-counter/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Word Counter</div>
+    <div class="tool-head">
+      <h1>Word Counter</h1>
+      <p class="lede">Words, characters, sentences and paragraphs counted live as you type, with how long the text takes to read out loud or silently.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="field">
+        <label class="label" for="text">Your text</label>
+        <textarea id="text" placeholder="Paste or type your text here. It is counted as you type and never leaves this page.">Everyday Tools is a set of small utilities for the numbers people deal with in a normal week. Each tool lives on its own page, works the same on a phone and a desktop, and explains the arithmetic underneath, so you can check the answer instead of trusting it.</textarea>
+      </div>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">Your text stays in this tab and is never sent anywhere.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>Word count, characters with and without spaces, sentences, paragraphs, the average word length, and two time estimates: how long the text takes to read silently, and how long it takes to say out loud. Everything updates as you type.</p>
+      <p>Nothing is uploaded. The counting happens in your browser, so the box is safe for a draft you would not paste into a website that stores it.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>Counting words sounds trivial and is not, because a word is a convention rather than a fact. This page uses the definition most word processors use: a word is a run of characters between whitespace.</p>
+      <div class="formula"><code>words = text.trim().split(/\s+/)</code><br><code>characters = text.length</code><br><code>sentences = runs of . ! ? or &hellip;</code></div>
+      <p>The reading speed behind the estimate is 200 words a minute, the middle of the range usually quoted for adults reading English on a screen, and close to the 238 words a minute measured across 190 studies in Brysbaert's 2019 meta-analysis of silent reading rates. Speaking is set at 130 words a minute, which is a comfortable presentation pace; audiobook narration runs faster, around 150 to 160.</p>
+      <p>The two numbers are estimates for planning, not measurements of you. Read the same paragraph twice and you will get two different times.</p>
+
+      <h2>Who it is for</h2>
+      <p>Students hitting a 1,500-word limit, anyone writing a cover letter that has to fit one page, social media posts where the counter on the platform counts characters rather than words, translators paid by the word, and speakers checking whether a five-minute talk is really five minutes.</p>
+      <p>It is not the right tool for a platform's own limit. Twitter, LinkedIn, SMS and meta descriptions count characters in their own way, and some of them count a link as a fixed number of characters no matter how long it is. It is also not a grammar checker, and it does not count pages, because a page depends on font, size and margins.</p>
+
+      <h2>A worked example</h2>
+      <p>Take this sentence: <em>"The quick brown fox jumps over the lazy dog."</em></p>
+      <ul>
+        <li>Words: <strong>9</strong>, because there are nine runs of characters between spaces</li>
+        <li>Characters with spaces: <strong>44</strong>, including the full stop</li>
+        <li>Characters without spaces: <strong>36</strong></li>
+        <li>Letters only: 35, so the average word is 35 &divide; 9 = <strong>3.9 letters</strong></li>
+        <li>Reading time at 200 words a minute: 9 &divide; 200 &times; 60 = <strong>2.7 seconds</strong></li>
+      </ul>
+      <p>Scale that to a 1,200-word article and you get about 6 minutes of reading and about 9 minutes of speaking, which is the difference between a blog post and a talk.</p>
+
+      <h2>How to read the result</h2>
+      <p>Use the word count for length limits and for anything paid by the word. Use characters when the limit is characters: SMS is 160 characters per segment, an X post is 280, a meta description is best under 160.</p>
+      <p>The average word length is a rough readability signal. English prose usually sits between 4.2 and 5.0 letters per word; much above 5.5 and the text is probably dense with technical terms, much below 4 and it is probably full of short function words and names.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>Hyphenated compounds count as one word here and as two in some editors. Numbers, symbols and emoji count as words if they are separated by spaces, which is not how a reader experiences them. Chinese, Japanese and Thai do not put spaces between words, so the word count for those languages will be close to the character count and much higher than a native count would be.</p>
+      <p>Finally, sentences are counted by punctuation. A text with no full stops returns one sentence, and an abbreviation like "Dr." or a decimal like 3.5 will be read as the end of a sentence. It is a good enough approximation for a word limit; it is not linguistic analysis.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../percentage-calculator/">Percentage Calculator<span>Percent of a number, one number as a percent…</span></a></li>
+        <li><a href="../random-number-generator/">Random Number Generator<span>Random whole numbers in any range, drawn…</span></a></li>
+        <li><a href="../password-generator/">Password Generator<span>Strong random passwords with the entropy…</span></a></li>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  var ta = document.getElementById('text');
+  function plural(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+  function duration(words, perMinute) {
+    if (!words) return '0 seconds';
+    var secs = Math.round(words / perMinute * 60);
+    if (secs < 60) return secs + ' seconds';
+    var m = Math.floor(secs / 60), s = secs % 60;
+    return m + ' min' + (s ? ' ' + s + ' sec' : '');
+  }
+  function calc() {
+    var t = ta.value;
+    var trimmed = t.replace(/^\s+|\s+$/g, '');
+    var words = trimmed ? trimmed.split(/\s+/) : [];
+    var letters = 0;
+    for (var i = 0; i < words.length; i++) {
+      letters += words[i].replace(/[^\p{L}\p{N}]/gu, '').length;
+    }
+    var noSpaces = t.replace(/\s/g, '').length;
+    var sentences = (t.match(/[.!?\u2026]+/g) || []).length;
+    if (trimmed && sentences === 0) sentences = 1;
+    var paras = trimmed ? trimmed.split(/\n\s*\n/).length : 0;
+    var avg = words.length ? (letters / words.length).toFixed(1) : '0.0';
+    var html = '';
+    html += '<div class="big">' + words.length + ' <small>' + (words.length === 1 ? 'word' : 'words') + '</small></div>';
+    html += '<p class="cap">' + plural(t.length, 'character', 'characters') + ' including spaces, ' + plural(noSpaces, 'character', 'characters') + ' without them.</p>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">Sentences</div><div class="v">' + sentences + '</div></div>';
+    html += '<div class="stat"><div class="k">Paragraphs</div><div class="v">' + paras + '</div></div>';
+    html += '<div class="stat"><div class="k">Reading time</div><div class="v">' + duration(words.length, 200) + '</div></div>';
+    html += '<div class="stat"><div class="k">Speaking time</div><div class="v">' + duration(words.length, 130) + '</div></div>';
+    html += '<div class="stat"><div class="k">Average word</div><div class="v">' + avg + ' letters</div></div>';
+    html += '</div>';
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../date-difference-calculator/">Date Difference Calculator</a>
+      <a href="../time-zone-converter/">Time Zone Converter</a>
+      <a href="../word-counter/">Word Counter</a>
+      <a href="../random-number-generator/">Random Number Generator</a>
+      <a href="../password-generator/">Password Generator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

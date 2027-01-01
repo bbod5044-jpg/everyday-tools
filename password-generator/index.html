@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password Generator — Strong Random Passwords</title>
+<meta name="description" content="Make strong random passwords in your browser, choose the length and character sets, and see how much entropy each one has.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/password-generator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Password Generator — Strong Random Passwords">
+<meta property="og:description" content="Make strong random passwords in your browser, choose the length and character sets, and see how much entropy each one has.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/password-generator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Password Generator — Strong Random Passwords">
+<meta name="twitter:description" content="Make strong random passwords in your browser, choose the length and character sets, and see how much entropy each one has.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Password Generator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/password-generator/",
+ "description": "Make strong random passwords in your browser, choose the length and character sets, and see how much entropy each one has.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Password Generator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/password-generator/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Password Generator</div>
+    <div class="tool-head">
+      <h1>Password Generator</h1>
+      <p class="lede">Random passwords built on your device, with the maths behind their strength shown rather than guessed at.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="len">Length</label>
+          <div class="input-wrap has-suffix">
+            <input id="len" type="number" inputmode="numeric" min="6" max="64" step="1" value="16">
+            <span class="suffix">characters</span>
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="howmany">How many</label>
+          <div class="input-wrap has-suffix">
+            <input id="howmany" type="number" inputmode="numeric" min="1" max="10" step="1" value="3">
+            <span class="suffix">passwords</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label">Include</span>
+        <div class="checks">
+          <label><input type="checkbox" id="lower" checked> Lowercase letters (a&ndash;z)</label>
+          <label><input type="checkbox" id="upper" checked> Uppercase letters (A&ndash;Z)</label>
+          <label><input type="checkbox" id="digits" checked> Digits (0&ndash;9)</label>
+          <label><input type="checkbox" id="symbols" checked> Symbols (!@#$%^&amp;*-_=+?)</label>
+          <label><input type="checkbox" id="plain"> Leave out look-alikes (0 O o l 1 I)</label>
+        </div>
+      </div>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">Generated in this tab and never sent anywhere. Save it in a password manager, not in a note.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>A set of random passwords, built on your device, with the number of bits of entropy behind them and a plain-language read on whether that is enough. You choose the length, which character types go in, and whether to leave out the characters that look like each other when you have to type the password from a screen.</p>
+      <p>The passwords are generated in the page and never transmitted. That is the whole point of doing it here rather than on a website that shows you a password it made for you.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>Strength here means entropy: how many guesses an attacker who knows your method would need. For a password drawn uniformly from a pool of characters:</p>
+      <div class="formula"><code>entropy (bits) = length &times; log<sub>2</sub>(pool size)</code></div>
+      <p>A 16-character password using 26 lowercase letters, 26 uppercase, 10 digits and the 13 symbols this page offers has a pool of 75, so 16 &times; log<sub>2</sub>(75) = 16 &times; 6.23 = <strong>99.7 bits</strong>. That is far beyond anything a brute-force attack can reach: at a billion guesses a second, 2<sup>100</sup> guesses is longer than the age of the universe.</p>
+      <p>The characters come from <code>crypto.getRandomValues</code>, the browser's cryptographic source, and each character class you tick is guaranteed to appear at least once. The recommendation that length matters more than complexity follows NIST SP 800-63B, the US standard for digital identity, which advises against forcing symbol-and-number rules and towards longer passwords checked against breach lists.</p>
+
+      <h2>Who it is for</h2>
+      <p>Anyone setting up an account who wants a password that is actually random rather than a word with a number stuck on the end. It is also useful when a site demands a specific combination: tick exactly the classes it insists on and no others.</p>
+      <p>It is not a password manager, and it cannot remember anything for you. A generated password you cannot store is worse than a passphrase you can, because you will end up reusing it. It also does not check whether a password has already appeared in a breach, because that check needs a network request and this page deliberately makes none.</p>
+
+      <h2>A worked example</h2>
+      <p>A 16-character password with all four character types.</p>
+      <ul>
+        <li>Pool: 26 + 26 + 10 + 13 = <strong>75 characters</strong></li>
+        <li>Entropy: 16 &times; log<sub>2</sub>(75) = 16 &times; 6.23 = <strong>99.7 bits</strong></li>
+        <li>Drop the symbols and the pool is 62, so 16 &times; 5.95 = <strong>95 bits</strong>, barely weaker</li>
+        <li>Drop to 8 characters with symbols: 8 &times; 6.23 = <strong>50 bits</strong>, which is roughly a few days of determined offline guessing against a fast hash</li>
+      </ul>
+      <p>The lesson in those four lines is that going from 8 to 16 characters adds 50 bits, while adding thirteen symbols adds about 6. Length is the lever.</p>
+
+      <h2>How to read the result</h2>
+      <p>Below about 65 bits, a password is fine for a forum and wrong for your email or bank. Above 90 bits, nothing practical breaks it, and the risk moves entirely to how you store it and where you type it.</p>
+      <p>The entropy figure assumes the attacker knows your settings and the password was drawn at random. It says nothing about a password you chose yourself, even if it looks complicated: "P@ssw0rd2027" has a pool of 80 by this arithmetic and about 30 bits in reality, because it is a dictionary word with substitutions.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>Entropy is not the only thing that matters. A password is also exposed by a site that stores it badly, by a phishing page, by a keylogger and by reuse. The single biggest improvement most people can make is a different password for every account, kept in a manager, with two-factor authentication on the important ones.</p>
+      <p>Some sites quietly break the rules this page follows: they reject symbols, cap the length at 12 or 16, or strip the password at a space. If a site refuses a good password, use the longest one it accepts rather than a simpler one, and note that a site capping length is telling you something about how it stores passwords.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../percentage-calculator/">Percentage Calculator<span>Percent of a number, one number as a percent…</span></a></li>
+        <li><a href="../word-counter/">Word Counter<span>Words, characters, sentences and reading…</span></a></li>
+        <li><a href="../random-number-generator/">Random Number Generator<span>Random whole numbers in any range, drawn…</span></a></li>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  var LOWER = 'abcdefghijklmnopqrstuvwxyz';
+  var UPPER = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  var DIGITS = '0123456789';
+  var SYMBOLS = '!@#$%^&*-_=+?';
+  var LOOKALIKE = /[0OolI1]/g;
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? Math.round(v) : null; }
+  function randInt(n) {
+    var buf = new Uint32Array(1);
+    var limit = Math.floor(4294967296 / n) * n;
+    var x;
+    do { crypto.getRandomValues(buf); x = buf[0]; } while (x >= limit);
+    return x % n;
+  }
+  function pick(set) { return set.charAt(randInt(set.length)); }
+  function shuffle(arr) {
+    for (var i = arr.length - 1; i > 0; i--) {
+      var j = randInt(i + 1);
+      var t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+    }
+    return arr;
+  }
+  function label(bits) {
+    if (bits < 45) return 'weak for anything important';
+    if (bits < 65) return 'okay, better with a few more characters';
+    if (bits < 90) return 'strong';
+    return 'very strong';
+  }
+  function calc() {
+    var len = num('len'), howmany = num('howmany');
+    var sets = [];
+    if (document.getElementById('lower').checked) sets.push(LOWER);
+    if (document.getElementById('upper').checked) sets.push(UPPER);
+    if (document.getElementById('digits').checked) sets.push(DIGITS);
+    if (document.getElementById('symbols').checked) sets.push(SYMBOLS);
+    if (document.getElementById('plain').checked) {
+      for (var s = 0; s < sets.length; s++) sets[s] = sets[s].replace(LOOKALIKE, '');
+    }
+    if (!len || len < 6 || len > 64 || !howmany || howmany < 1 || howmany > 10 || !sets.length) {
+      out.innerHTML = '<p class="cap">Choose a length between 6 and 64 and at least one kind of character.</p>';
+      return;
+    }
+    var pool = sets.join('');
+    if (!pool.length) { out.innerHTML = '<p class="cap">Those settings leave no characters to use.</p>'; return; }
+    var list = [];
+    for (var k = 0; k < howmany; k++) {
+      var chars = [];
+      for (var i = 0; i < sets.length && i < len; i++) chars.push(pick(sets[i]));
+      while (chars.length < len) chars.push(pick(pool));
+      list.push(shuffle(chars).join(''));
+    }
+    var bits = len * (Math.log(pool.length) / Math.LN2);
+    var html = '';
+    html += '<ul class="out-list">';
+    for (var j = 0; j < list.length; j++) html += '<li><span>' + list[j].replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</span></li>';
+    html += '</ul>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">Entropy</div><div class="v">' + bits.toFixed(0) + ' bits</div></div>';
+    html += '<div class="stat"><div class="k">Strength</div><div class="v">' + label(bits) + '</div></div>';
+    html += '<div class="stat"><div class="k">Characters to choose from</div><div class="v">' + pool.length + '</div></div>';
+    html += '</div>';
+    if (bits < 65) {
+      html += '<div class="warn">Under 65 bits is short for an account that holds money or email. Use at least 14 characters, or a passphrase of four or five random words.</div>';
+    }
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../date-difference-calculator/">Date Difference Calculator</a>
+      <a href="../time-zone-converter/">Time Zone Converter</a>
+      <a href="../word-counter/">Word Counter</a>
+      <a href="../random-number-generator/">Random Number Generator</a>
+      <a href="../password-generator/">Password Generator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
