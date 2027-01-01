@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discount Calculator — Sale Price, Savings and Stacked Discounts</title>
+<meta name="description" content="Work out a sale price from a percentage discount, add a second stacked discount and sales tax, and see the effective discount you actually got.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/discount-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Discount Calculator — Sale Price, Savings and Stacked Discounts">
+<meta property="og:description" content="Work out a sale price from a percentage discount, add a second stacked discount and sales tax, and see the effective discount you actually got.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/discount-calculator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Discount Calculator — Sale Price, Savings and Stacked Discounts">
+<meta name="twitter:description" content="Work out a sale price from a percentage discount, add a second stacked discount and sales tax, and see the effective discount you actually got.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Discount Calculator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/discount-calculator/",
+ "description": "Work out a sale price from a percentage discount, add a second stacked discount and sales tax, and see the effective discount you actually got.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Discount Calculator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/discount-calculator/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Discount Calculator</div>
+    <div class="tool-head">
+      <h1>Discount Calculator</h1>
+      <p class="lede">What a price becomes after a percentage discount, what you save, and what happens when a shop stacks a second discount on top and then adds tax.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="field">
+        <label class="label" for="price">Original price</label>
+        <div class="input-wrap">
+          <input id="price" type="number" inputmode="decimal" min="0" max="10000000" step="0.01" value="80">
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="d1">Discount</label>
+          <div class="input-wrap has-suffix">
+            <input id="d1" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="25">
+            <span class="suffix">%</span>
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="d2">Second discount</label>
+          <div class="input-wrap has-suffix">
+            <input id="d2" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="0">
+            <span class="suffix">%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="label" for="tax">Sales tax added after the discount</label>
+        <div class="input-wrap has-suffix">
+          <input id="tax" type="number" inputmode="decimal" min="0" max="40" step="0.1" value="0">
+          <span class="suffix">%</span>
+        </div>
+        <p class="hint">Leave at 0 if the price already includes tax.</p>
+      </div>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">Works in any currency. Nothing you type leaves your device.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>Three numbers that shops make surprisingly hard to work out in your head: the price after a percentage discount, the amount you actually save, and the true size of the discount when a second one is stacked on top. It also adds sales tax at the right point, after the discount, which is the way tax works in most places.</p>
+      <p>The result includes the effective discount, which is the one honest number to compare between offers. A 30% discount and a 25% plus 10% deal are not the same, and the difference is bigger than most shoppers assume.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>A percentage discount is simple arithmetic, but it is easy to apply in the wrong order:</p>
+      <div class="formula"><code>sale price = original &times; (1 &minus; d &divide; 100)</code><br><code>stacked = original &times; (1 &minus; d1 &divide; 100) &times; (1 &minus; d2 &divide; 100)</code><br><code>with tax = stacked &times; (1 + tax &divide; 100)</code></div>
+      <p>Stacked discounts multiply because the second is calculated on the already-reduced price. That is the same arithmetic as compound interest running backwards, and it is why the two percentages never add up.</p>
+      <p>On the legal side, the US Federal Trade Commission's Guide Against Deceptive Pricing (16 CFR Part 233) is the rule that a "was" price has to be a genuine former price, not an invented one, so the discount on the ticket is supposed to mean something.</p>
+
+      <h2>Who it is for</h2>
+      <p>Shoppers checking a sale tag, anyone comparing "30% off" with "extra 10% off at checkout", small sellers pricing a promotion, and anyone working out what a purchase will really cost once tax is added.</p>
+      <p>It is not built for multi-buy offers ("3 for 2", "buy one get one half price"), for loyalty points, for coupons with a minimum spend, or for discounts that apply to one item in a basket of many. Those need the basket total, not a single price.</p>
+
+      <h2>A worked example</h2>
+      <p>A jacket at 80, marked 25% off, with an extra 10% taken at the till, and 8% sales tax.</p>
+      <ul>
+        <li>First discount: 80 &times; 0.75 = <strong>60</strong></li>
+        <li>Second discount: 60 &times; 0.90 = <strong>54</strong></li>
+        <li>Saved so far: 80 &minus; 54 = <strong>26</strong>, which is 32.5% off, not the 35% the two percentages suggest</li>
+        <li>Tax on the discounted price: 54 &times; 0.08 = 4.32, so you pay <strong>58.32</strong></li>
+      </ul>
+      <p>The gap between 35% and 32.5% looks small on an 80 purchase. On a 1,200 laptop it is 30 of real money, and that is the point of the effective discount figure.</p>
+
+      <h2>How to read the result</h2>
+      <p>Ignore the headline percentage and look at the final price and the effective discount. If a shop advertises "up to 50% off", the effective discount for the item in your hand is the number that matters, and it is often 10 or 20%.</p>
+      <p>With tax, check whether the price on the tag already includes it. In most of Europe and in Egypt the shelf price is the final price; in the US and Canada tax is usually added at the till, which is why the number at checkout is bigger than the ticket.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>A discount is only a saving if you were going to buy the thing at the original price. Shops know this, which is why discounts are timed for when you are already in the shop. The 25% you saved on something you did not need is 100% spent.</p>
+      <p>The arithmetic also assumes the original price was real. Reference pricing rules vary by country and are weakly enforced, so a "was 120, now 80" tag can describe a price the item never actually sold at. And this page ignores shipping, return costs, and the fact that a discounted item is often a different model with a different specification from the one the original price belonged to.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../loan-payment-calculator/">Loan Payment Calculator<span>The monthly payment on a fixed-rate loan, the…</span></a></li>
+        <li><a href="../compound-interest-calculator/">Compound Interest Calculator<span>What savings grow to with monthly deposits,…</span></a></li>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+        <li><a href="../ideal-weight-calculator/">Ideal Weight Calculator<span>A healthy weight range for your height, with…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : null; }
+  function money(n) { return n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function calc() {
+    var price = num('price'), d1 = num('d1') || 0, d2 = num('d2') || 0, tax = num('tax') || 0;
+    if (price === null || price < 0 || d1 < 0 || d1 > 100 || d2 < 0 || d2 > 100) {
+      out.innerHTML = '<p class="cap">Enter a price and a discount between 0 and 100%.</p>';
+      return;
+    }
+    var after1 = price * (1 - d1 / 100);
+    var after2 = after1 * (1 - d2 / 100);
+    var final = after2 * (1 + tax / 100);
+    var saved = price - after2;
+    var effective = price > 0 ? (saved / price) * 100 : 0;
+    var html = '';
+    html += '<div class="big">' + money(final) + '</div>';
+    html += '<p class="cap">' + (tax > 0 ? 'The price you pay, after the discount and ' + tax + '% tax.' : 'The price you pay at the till.') + '</p>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">You save</div><div class="v">' + money(saved) + '</div></div>';
+    html += '<div class="stat"><div class="k">Effective discount</div><div class="v">' + effective.toFixed(1) + '%</div></div>';
+    if (d2 > 0) {
+      html += '<div class="stat"><div class="k">After the first discount</div><div class="v">' + money(after1) + '</div></div>';
+    }
+    if (tax > 0) {
+      html += '<div class="stat"><div class="k">Tax added</div><div class="v">' + money(final - after2) + '</div></div>';
+    }
+    html += '</div>';
+    if (d2 > 0 && Math.abs(d1 + d2 - effective) > 0.05) {
+      html += '<p class="cap">Two discounts of ' + d1 + '% and ' + d2 + '% do not add up to ' + (d1 + d2) + '%. The second one is taken off what is left, so the real discount is ' + effective.toFixed(1) + '%.</p>';
+    }
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

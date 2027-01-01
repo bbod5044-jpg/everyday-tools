@@ -188,3 +188,13 @@ table.t td:first-child{color:var(--ink);font-weight:600}
 .mini .result{margin-top:2px;padding:14px 16px}
 .mini .result .big{font-size:clamp(23px,5.4vw,29px)}
 .mini p.hint{margin:0}
+
+/* home page tool groups */
+.tool-group{margin:34px 0 0;scroll-margin-top:80px}
+.tool-group:first-of-type{margin-top:24px}
+.tool-group h2{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:650;margin:0 0 6px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.tool-group .group-note{margin:0;font-size:14px;color:var(--muted)}
+.tool-group .tools{margin-top:14px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0}
+.jump a{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13.5px;font-weight:600;color:var(--ink-2)}
+.jump a:hover{border-color:var(--accent-line);text-decoration:none;color:var(--accent)}

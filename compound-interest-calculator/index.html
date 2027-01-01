@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compound Interest Calculator — Savings Growth with Monthly Deposits</title>
+<meta name="description" content="See what a starting amount plus a monthly deposit grows to over time at a fixed annual rate, with the interest broken out year by year.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/compound-interest-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Compound Interest Calculator — Savings Growth with Monthly Deposits">
+<meta property="og:description" content="See what a starting amount plus a monthly deposit grows to over time at a fixed annual rate, with the interest broken out year by year.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/compound-interest-calculator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Compound Interest Calculator — Savings Growth with Monthly Deposits">
+<meta name="twitter:description" content="See what a starting amount plus a monthly deposit grows to over time at a fixed annual rate, with the interest broken out year by year.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Compound Interest Calculator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/compound-interest-calculator/",
+ "description": "See what a starting amount plus a monthly deposit grows to over time at a fixed annual rate, with the interest broken out year by year.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Compound Interest Calculator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/compound-interest-calculator/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Compound Interest Calculator</div>
+    <div class="tool-head">
+      <h1>Compound Interest Calculator</h1>
+      <p class="lede">What a lump sum plus a monthly deposit grows to at a fixed rate, how much of the final figure is interest, and what the same money looks like after tax and inflation.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="start">Starting amount</label>
+          <div class="input-wrap">
+            <input id="start" type="number" inputmode="decimal" min="0" max="100000000" step="100" value="5000">
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="monthly">Added each month</label>
+          <div class="input-wrap">
+            <input id="monthly" type="number" inputmode="decimal" min="0" max="100000" step="10" value="200">
+          </div>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="rate">Annual rate</label>
+          <div class="input-wrap has-suffix">
+            <input id="rate" type="number" inputmode="decimal" min="0" max="30" step="0.1" value="7">
+            <span class="suffix">% a year</span>
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="years">Years</label>
+          <div class="input-wrap has-suffix">
+            <input id="years" type="number" inputmode="numeric" min="1" max="60" step="1" value="10">
+            <span class="suffix">years</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="label" for="freq">Compounding</label>
+        <select id="freq">
+          <option value="12" selected>Monthly</option>
+          <option value="4">Quarterly</option>
+          <option value="1">Once a year</option>
+          <option value="365">Daily</option>
+        </select>
+      </div>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">A projection at a fixed rate, in whatever currency you type. Nothing you type leaves your device.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>Compound interest is interest that earns interest. This page takes a starting amount, adds whatever you put in each month, grows the balance at a fixed annual rate, and shows you the total, how much of it you contributed yourself, and how much the money earned on its own. It also shows the effective annual rate, which is the number you can compare between accounts.</p>
+      <p>The last few years are listed under the result, because that is where compounding does most of its work: the growth in year ten is much larger than the growth in year two, on the same money.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>The textbook formula for a lump sum is:</p>
+      <div class="formula"><code>A = P &times; (1 + r/n)<sup>n&times;t</sup></code><br><span style="font-size:13px;color:var(--muted)">P is the starting amount, r the annual rate as a decimal, n the compounds per year, t the years</span></div>
+      <p>Regular deposits need a second term, the future value of an annuity:</p>
+      <div class="formula"><code>FV = PMT &times; ((1 + i)<sup>m</sup> &minus; 1) &divide; i</code><br><span style="font-size:13px;color:var(--muted)">PMT is the monthly deposit, i the monthly rate, m the number of months</span></div>
+      <p>The calculator walks month by month instead of using the closed form, which gives the same answer and lets it apply the deposit at the end of each month, the way a bank does. The effective annual rate is (1 + r/n)<sup>n</sup> &minus; 1, the definition used for the APY that US banks must disclose under the Truth in Savings Act, and the AER used in the UK.</p>
+
+      <h2>Who it is for</h2>
+      <p>Anyone deciding how much to save each month, comparing a savings account with a fixed-term deposit, or showing a teenager why starting at 25 beats starting at 35. It is also a quick sanity check on a pension or investment projection someone has quoted you.</p>
+      <p>It is not a model of an investment portfolio. It assumes one fixed rate that never changes, no fees, no tax and no inflation. Real markets do not pay 7% every year; they pay 20%, then minus 12%, then 3%. Averages hide that, and the order of the good and bad years matters more than the average when you are paying in monthly.</p>
+
+      <h2>A worked example</h2>
+      <p>5,000 to start, 200 a month, 7% a year, monthly compounding, for 10 years.</p>
+      <ul>
+        <li>Monthly rate: 7% &divide; 12 = 0.5833% = 0.005833</li>
+        <li>The starting 5,000 grows to 5,000 &times; 1.005833<sup>120</sup> = <strong>10,048</strong></li>
+        <li>The deposits: 200 &times; (1.005833<sup>120</sup> &minus; 1) &divide; 0.005833 = 200 &times; 173.08 = <strong>34,616</strong></li>
+        <li>Total: <strong>44,665</strong>, of which you contributed 5,000 + 24,000 = 29,000</li>
+        <li>Interest earned: 44,665 &minus; 29,000 = <strong>15,665</strong>, about 35% of the final balance</li>
+      </ul>
+      <p>Run the same figures for 30 years and the balance is about 284,600 on 77,000 of contributions. Nothing about the rate changed; only the time did.</p>
+
+      <h2>How to read the result</h2>
+      <p>Compare the interest earned with what you put in. In the early years the contributions dominate and the interest looks like a rounding error, which is exactly when most people stop. By year 20 the interest is doing more work than the deposits.</p>
+      <p>The effective annual rate is the honest rate to compare. An account advertising 7% compounded monthly pays 7.23% over a year; one compounding daily pays 7.25%. On a large balance that gap is real money, and it is the number the law requires banks to disclose.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>Three things eat the result and none of them are in the formula. Tax, first: interest is usually taxed as it is paid, so a 7% account in a 20% tax band earns you 5.6%. Inflation, second: at 3% inflation, money in 20 years buys about 55% of what it buys today, so a nominal doubling is not a real doubling. Fees, third: a 1% annual fee on a 7% return removes about 15% of the final balance over 25 years.</p>
+      <p>And the fixed-rate assumption is the biggest simplification of all. A projection is a description of a straight line; savings and investments are not straight lines. Use it for planning, not for promises.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../loan-payment-calculator/">Loan Payment Calculator<span>The monthly payment on a fixed-rate loan, the…</span></a></li>
+        <li><a href="../discount-calculator/">Discount Calculator<span>The price after a percentage off, with…</span></a></li>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+        <li><a href="../ideal-weight-calculator/">Ideal Weight Calculator<span>A healthy weight range for your height, with…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : null; }
+  function money(n) { return n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function calc() {
+    var start = num('start') || 0, monthly = num('monthly') || 0, rate = num('rate'), years = num('years');
+    var n = parseFloat(document.getElementById('freq').value);
+    if (rate === null || rate < 0 || !years || years <= 0) {
+      out.innerHTML = '<p class="cap">Enter a rate and a number of years to see the projection.</p>';
+      return;
+    }
+    var months = Math.round(years * 12);
+    var mrate = Math.pow(1 + rate / 100 / n, n / 12) - 1;
+    var bal = start, contributed = start, rows = [], yearMark = 0;
+    for (var m = 1; m <= months; m++) {
+      bal = bal * (1 + mrate) + monthly;
+      contributed += monthly;
+      if (m % 12 === 0) { rows.push({ y: m / 12, bal: bal, contributed: contributed }); }
+    }
+    var interest = bal - contributed;
+    var effective = (Math.pow(1 + rate / 100 / n, n) - 1) * 100;
+    var html = '';
+    html += '<div class="big">' + money(bal) + '</div>';
+    html += '<p class="cap">After ' + years + ' years at ' + rate + '% with ' + money(monthly) + ' added every month.</p>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">You put in</div><div class="v">' + money(contributed) + '</div></div>';
+    html += '<div class="stat"><div class="k">Interest earned</div><div class="v">' + money(interest) + '</div></div>';
+    html += '<div class="stat"><div class="k">Effective annual rate</div><div class="v">' + effective.toFixed(2) + '%</div></div>';
+    html += '<div class="stat"><div class="k">Interest share of the total</div><div class="v">' + (bal > 0 ? Math.round(interest / bal * 100) : 0) + '%</div></div>';
+    html += '</div>';
+    if (rows.length) {
+      html += '<ul class="conv-list">';
+      var show = rows.slice(-5);
+      for (var i = 0; i < show.length; i++) {
+        html += '<li><span class="u">After ' + show[i].y + ' years</span><span class="n">' + money(show[i].bal) + '</span></li>';
+      }
+      html += '</ul>';
+    }
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
