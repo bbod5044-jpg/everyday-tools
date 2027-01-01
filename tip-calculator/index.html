@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tip Calculator — Tip, Total and Split per Person</title>
+<meta name="description" content="Work out the tip on a bill, the total to pay and what each person owes when the table splits it.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/tip-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Tip Calculator — Tip, Total and Split per Person">
+<meta property="og:description" content="Work out the tip on a bill, the total to pay and what each person owes when the table splits it.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/tip-calculator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tip Calculator — Tip, Total and Split per Person">
+<meta name="twitter:description" content="Work out the tip on a bill, the total to pay and what each person owes when the table splits it.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Tip Calculator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/tip-calculator/",
+ "description": "Work out the tip on a bill, the total to pay and what each person owes when the table splits it.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Tip Calculator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/tip-calculator/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Tip Calculator</div>
+    <div class="tool-head">
+      <h1>Tip Calculator</h1>
+      <p class="lede">The tip on a bill, the total, and what each person owes when a table splits it, without the arithmetic happening at the table.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="field">
+        <label class="label" for="bill">Bill, before the tip</label>
+        <div class="input-wrap">
+          <input id="bill" type="number" inputmode="decimal" min="0" max="1000000" step="0.01" value="86.40">
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="pct">Tip</label>
+          <div class="input-wrap has-suffix">
+            <input id="pct" type="number" inputmode="decimal" min="0" max="100" step="1" value="18">
+            <span class="suffix">%</span>
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="people">Splitting between</label>
+          <div class="input-wrap has-suffix">
+            <input id="people" type="number" inputmode="numeric" min="1" max="50" step="1" value="4">
+            <span class="suffix">people</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">Works in any currency. Nothing you type leaves your device.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>The tip on a bill, the total to pay, and the share for each person when the table splits it. It also shows the rounded-up per-person figure and what that leaves over, because nobody wants to be the one doing long division on a phone at the end of dinner.</p>
+      <p>Enter the bill before the tip, and only the part of it that you want to tip on. If a service charge is already on the bill, put the bill in without it.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>Three lines of arithmetic:</p>
+      <div class="formula"><code>tip = bill &times; percent &divide; 100</code><br><code>total = bill + tip</code><br><code>each = total &divide; people</code></div>
+      <p>There is no authority behind the percentage. Tipping is custom, not law, in almost every country: in the United States 15 to 20% at a restaurant is expected because staff are paid a lower base wage and tips make up the difference, in the UK and much of Europe 10% or a round-up is normal where service is not included, and in Japan or China leaving money on the table can be awkward. Egypt usually adds a service charge of around 12% to the bill, and a small extra is welcome but not compulsory.</p>
+      <p>One honest note on the arithmetic: in the United States, tipping on the pre-tax amount is the traditional method and tipping on the total is common. The difference on a normal bill is small, about one and a half per cent of the tip.</p>
+
+      <h2>Who it is for</h2>
+      <p>Groups splitting a restaurant bill, travellers who cannot remember what is expected in the country they are in, and anyone paying for a service where the price does not include the person doing it.</p>
+      <p>It is not a bill splitter for uneven orders, where one person had the steak and two had a salad; that needs item-level splitting, which is a different calculation. It also does not decide what is fair. The percentage is a local custom and the only real rule is that the person serving you did the work.</p>
+
+      <h2>A worked example</h2>
+      <p>A bill of 86.40, four people, an 18% tip.</p>
+      <ul>
+        <li>Tip = 86.40 &times; 0.18 = <strong>15.55</strong></li>
+        <li>Total = 86.40 + 15.55 = <strong>101.95</strong></li>
+        <li>Each person = 101.95 &divide; 4 = <strong>25.49</strong></li>
+        <li>Rounded up to 25.50 each, the table leaves 102.00, which is <strong>0.05 over</strong> the exact total</li>
+      </ul>
+      <p>That last line is the reason to round up rather than down: the extra is pennies, and the alternative is a card machine and four people transferring each other small amounts.</p>
+
+      <h2>How to read the result</h2>
+      <p>The big number is what the table pays in total. If you are paying by card and splitting, the per-person figure is the one to use, and the rounded figure is what to ask everyone for.</p>
+      <p>For a quick mental check: 20% is the bill divided by five, 15% is 10% plus half of that again, and 10% is the bill with the decimal point moved one place left. Those three cover almost every situation without a calculator.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>A tip is not a substitute for a service charge. In many countries a charge of 10 to 15% is added automatically and shown on the bill, and tipping on top of it means paying twice. Read the bill before you use this page.</p>
+      <p>It also cannot judge service. Tipping by formula rewards a bad meal as much as a good one, and in places where staff pool tips, the percentage you leave is shared rather than going to the person who earned it. And the percentage is a custom that changes: what counted as generous ten years ago is now ordinary in some cities and still too much in others.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../loan-payment-calculator/">Loan Payment Calculator<span>The monthly payment on a fixed-rate loan, the…</span></a></li>
+        <li><a href="../compound-interest-calculator/">Compound Interest Calculator<span>What savings grow to with monthly deposits,…</span></a></li>
+        <li><a href="../discount-calculator/">Discount Calculator<span>The price after a percentage off, with…</span></a></li>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : null; }
+  function money(n) { return n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function calc() {
+    var bill = num('bill'), pct = num('pct'), people = num('people');
+    if (bill === null || bill < 0 || pct === null || pct < 0 || !people || people < 1) {
+      out.innerHTML = '<p class="cap">Enter a bill, a tip percentage and how many people are paying.</p>';
+      return;
+    }
+    var tip = bill * pct / 100;
+    var total = bill + tip;
+    var each = total / people;
+    var eachRounded = Math.ceil(each * 100) / 100;
+    var html = '';
+    html += '<div class="big">' + money(total) + '</div>';
+    html += '<p class="cap">Total to pay, including the tip of ' + money(tip) + ' at ' + pct + '%.</p>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">Bill</div><div class="v">' + money(bill) + '</div></div>';
+    html += '<div class="stat"><div class="k">Tip</div><div class="v">' + money(tip) + '</div></div>';
+    html += '<div class="stat"><div class="k">Each person</div><div class="v">' + money(each) + '</div></div>';
+    if (people > 1) {
+      html += '<div class="stat"><div class="k">Each, rounded up</div><div class="v">' + money(eachRounded) + '</div></div>';
+      html += '<div class="stat"><div class="k">Left over if everyone rounds up</div><div class="v">' + money(eachRounded * people - total) + '</div></div>';
+    }
+    html += '</div>';
+    if (pct === 0) {
+      html += '<p class="cap">A tip of 0% is normal where service is already included in the price, as it usually is in most of Europe and in Egypt. Check the bill for a service charge before adding one.</p>';
+    }
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../date-difference-calculator/">Date Difference Calculator</a>
+      <a href="../time-zone-converter/">Time Zone Converter</a>
+      <a href="../word-counter/">Word Counter</a>
+      <a href="../random-number-generator/">Random Number Generator</a>
+      <a href="../password-generator/">Password Generator</a>
+      <a href="../fuel-cost-calculator/">Fuel Cost Calculator</a>
+      <a href="../tip-calculator/">Tip Calculator</a>
+      <a href="../cooking-measurement-converter/">Cooking Measurement Converter</a>
+      <a href="../water-intake-calculator/">Water Intake Calculator</a>
+      <a href="../body-fat-calculator/">Body Fat Calculator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuel Cost Calculator — Petrol Cost for a Trip</title>
+<meta name="description" content="Work out how much fuel a journey uses and what it costs, from the distance, your consumption figure and the price at the pump.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/fuel-cost-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Fuel Cost Calculator — Petrol Cost for a Trip">
+<meta property="og:description" content="Work out how much fuel a journey uses and what it costs, from the distance, your consumption figure and the price at the pump.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/fuel-cost-calculator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Fuel Cost Calculator — Petrol Cost for a Trip">
+<meta name="twitter:description" content="Work out how much fuel a journey uses and what it costs, from the distance, your consumption figure and the price at the pump.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Fuel Cost Calculator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/fuel-cost-calculator/",
+ "description": "Work out how much fuel a journey uses and what it costs, from the distance, your consumption figure and the price at the pump.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Fuel Cost Calculator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/fuel-cost-calculator/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Fuel Cost Calculator</div>
+    <div class="tool-head">
+      <h1>Fuel Cost Calculator</h1>
+      <p class="lede">What a journey will burn and what it will cost, in litres or gallons, from your own consumption figure and the price where you fill up.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="dist">Distance</label>
+          <div class="input-wrap has-suffix">
+            <input id="dist" type="number" inputmode="decimal" min="0" max="100000" step="1" value="420">
+            <span class="suffix" id="dist-suffix">km</span>
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="dunit">Distance unit</label>
+          <select id="dunit">
+            <option value="km" selected>Kilometres</option>
+            <option value="mi">Miles</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="cons">Consumption</label>
+          <div class="input-wrap">
+            <input id="cons" type="number" inputmode="decimal" min="0.1" max="100" step="0.1" value="7.5">
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="cunit">Consumption unit</label>
+          <select id="cunit">
+            <option value="l100" selected>Litres per 100 km</option>
+            <option value="kml">Kilometres per litre</option>
+            <option value="mpgus">Miles per gallon (US)</option>
+            <option value="mpguk">Miles per gallon (UK)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="price">Fuel price</label>
+          <div class="input-wrap">
+            <input id="price" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="15">
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="punit">Price unit</label>
+          <select id="punit">
+            <option value="l" selected>Per litre</option>
+            <option value="gus">Per gallon (US)</option>
+            <option value="guk">Per gallon (UK)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="checks">
+          <label><input type="checkbox" id="round"> This is one way, double it for the return trip</label>
+        </div>
+      </div>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">Costs come out in whatever currency you enter. Nothing you type leaves your device.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>How much fuel a journey will use, what that fuel will cost, and what the trip costs per kilometre or per 100 km. It accepts the four consumption figures people actually quote, litres per 100 km, kilometres per litre and miles per gallon in both the US and UK versions, and it accepts the price per litre or per gallon, so you can use it anywhere.</p>
+      <p>There is a switch for a return trip, because doubling a one-way figure in your head is the most common way to get this wrong by a factor of two.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>Fuel used is distance multiplied by consumption, once both are in the same language:</p>
+      <div class="formula"><code>litres = km &divide; 100 &times; (L/100 km)</code><br><code>litres = km &divide; (km per litre)</code><br><code>litres = km &times; 3.7854 &divide; (mpg &times; 1.6093)</code><br><code>cost = litres &times; price per litre</code></div>
+      <p>The conversion factors are the exact definitions: a US gallon is 3.785411784 litres, an imperial gallon is 4.54609 litres, and a mile is 1.609344 km. The consumption figure you type should be the one from your own car rather than the brochure. Official figures come from a laboratory cycle, the WLTP in Europe and the EPA test in the United States, and both are optimistic about real driving by 10 to 30%.</p>
+
+      <h2>Who it is for</h2>
+      <p>Anyone deciding whether to drive or take the train, splitting fuel with passengers, checking a mileage claim, or working out what a delivery round actually costs before quoting for it. It is also the quick way to see that a car doing 12 L/100 km costs about twice as much to run as one doing 6.</p>
+      <p>It is not a total cost of ownership calculation. It leaves out depreciation, insurance, servicing, tyres, tolls and parking, which for most people add up to more than the fuel. It also cannot model a route: it takes the distance you give it, so use the real driving distance rather than the straight line between two towns.</p>
+
+      <h2>A worked example</h2>
+      <p>A 420 km drive in a car that uses 7.5 litres per 100 km, with fuel at 15.00 a litre.</p>
+      <ul>
+        <li>Fuel = 420 &divide; 100 &times; 7.5 = <strong>31.5 litres</strong></li>
+        <li>Cost = 31.5 &times; 15.00 = <strong>472.50</strong></li>
+        <li>Per km = 472.50 &divide; 420 = <strong>1.125 a kilometre</strong></li>
+        <li>Per 100 km = <strong>112.50</strong>, which is simply the consumption figure multiplied by the price</li>
+      </ul>
+      <p>That last line is worth remembering: at any price, the cost per 100 km is your L/100 km figure times the price per litre. At 15 a litre, every litre per 100 km you shave off the car's consumption saves 15 per hundred kilometres driven.</p>
+
+      <h2>How to read the result</h2>
+      <p>The big figure is the money. The fuel figure in litres is what you will actually put in the tank, so round it up: you cannot buy 31.5 litres if the pump stops at 31.48 and the tank is not empty when you start.</p>
+      <p>If you are comparing two cars, compare the consumption figures, not the cost per trip, because the cost moves with the pump price while the consumption does not.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>Real consumption is not one number. A car that does 6 L/100 km on a motorway can do 9 in city traffic, and cold starts, air conditioning, a full boot, roof bars, under-inflated tyres and a heavy right foot all push it up. The figure on your dashboard is usually an average since the last reset and may be optimistic itself.</p>
+      <p>Prices vary by station, by day and by country, and this page does not know about tolls, congestion charges or the cost of the detour to a cheaper pump. For a long trip, add 10% to the fuel figure as a working margin and you will rarely be surprised.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../unit-converter/">Unit Converter<span>Length, weight, temperature and area,…</span></a></li>
+        <li><a href="../cooking-measurement-converter/">Cooking Measurement Converter<span>Cups to grams and back for a real ingredient,…</span></a></li>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+        <li><a href="../ideal-weight-calculator/">Ideal Weight Calculator<span>A healthy weight range for your height, with…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  var GAL_US = 3.785411784, GAL_UK = 4.54609, MI = 1.609344;
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : null; }
+  function money(n) { return n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function calc() {
+    var d = num('dist'), c = num('cons'), p = num('price');
+    var dunit = document.getElementById('dunit').value;
+    var cunit = document.getElementById('cunit').value;
+    var punit = document.getElementById('punit').value;
+    document.getElementById('dist-suffix').textContent = dunit === 'km' ? 'km' : 'mi';
+    if (!d || d <= 0 || !c || c <= 0 || p === null || p < 0) {
+      out.innerHTML = '<p class="cap">Enter a distance, a consumption figure and a fuel price.</p>';
+      return;
+    }
+    var km = dunit === 'km' ? d : d * MI;
+    var litres;
+    if (cunit === 'l100') litres = km / 100 * c;
+    else if (cunit === 'kml') litres = km / c;
+    else if (cunit === 'mpgus') litres = km * GAL_US / (c * MI);
+    else litres = km * GAL_UK / (c * MI);
+    if (document.getElementById('round').checked) { km = km * 2; litres = litres * 2; }
+    var cost;
+    if (punit === 'l') cost = litres * p;
+    else if (punit === 'gus') cost = litres / GAL_US * p;
+    else cost = litres / GAL_UK * p;
+    var per100 = km > 0 ? litres / km * 100 : 0;
+    var html = '';
+    html += '<div class="big">' + money(cost) + '</div>';
+    html += '<p class="cap">For ' + Math.round(km) + ' km' + (document.getElementById('round').checked ? ' including the return trip' : '') + ', at ' + money(p) + ' per ' + (punit === 'l' ? 'litre' : punit === 'gus' ? 'US gallon' : 'UK gallon') + '.</p>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">Fuel needed</div><div class="v">' + litres.toFixed(1) + ' L</div></div>';
+    html += '<div class="stat"><div class="k">In US gallons</div><div class="v">' + (litres / GAL_US).toFixed(1) + ' gal</div></div>';
+    html += '<div class="stat"><div class="k">Cost per km</div><div class="v">' + (cost / km).toFixed(3) + '</div></div>';
+    html += '<div class="stat"><div class="k">Cost per 100 km</div><div class="v">' + money(cost / km * 100) + '</div></div>';
+    html += '<div class="stat"><div class="k">Your consumption</div><div class="v">' + per100.toFixed(1) + ' L/100 km</div></div>';
+    html += '</div>';
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../date-difference-calculator/">Date Difference Calculator</a>
+      <a href="../time-zone-converter/">Time Zone Converter</a>
+      <a href="../word-counter/">Word Counter</a>
+      <a href="../random-number-generator/">Random Number Generator</a>
+      <a href="../password-generator/">Password Generator</a>
+      <a href="../fuel-cost-calculator/">Fuel Cost Calculator</a>
+      <a href="../tip-calculator/">Tip Calculator</a>
+      <a href="../cooking-measurement-converter/">Cooking Measurement Converter</a>
+      <a href="../water-intake-calculator/">Water Intake Calculator</a>
+      <a href="../body-fat-calculator/">Body Fat Calculator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

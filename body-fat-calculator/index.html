@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Body Fat Calculator — Tape Measure Method</title>
+<meta name="description" content="Estimate body fat percentage from a tape measure using the US Navy method, with a second estimate from BMI and age for comparison.">
+<link rel="canonical" href="https://bbod5044-jpg.github.io/everyday-tools/body-fat-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="4YppDGzy8oRCDaY6lERfwCUP1KNlWX0RY6eQLyzCaRI">
+<meta name="theme-color" content="#f5f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Tools">
+<meta property="og:title" content="Body Fat Calculator — Tape Measure Method">
+<meta property="og:description" content="Estimate body fat percentage from a tape measure using the US Navy method, with a second estimate from BMI and age for comparison.">
+<meta property="og:url" content="https://bbod5044-jpg.github.io/everyday-tools/body-fat-calculator/">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Body Fat Calculator — Tape Measure Method">
+<meta name="twitter:description" content="Estimate body fat percentage from a tape measure using the US Navy method, with a second estimate from BMI and age for comparison.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Body Fat Calculator",
+ "url": "https://bbod5044-jpg.github.io/everyday-tools/body-fat-calculator/",
+ "description": "Estimate body fat percentage from a tape measure using the US Navy method, with a second estimate from BMI and age for comparison.",
+ "applicationCategory": "UtilitiesApplication",
+ "operatingSystem": "Any",
+ "browserRequirements": "Requires JavaScript",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Body Fat Calculator",
+   "item": "https://bbod5044-jpg.github.io/everyday-tools/body-fat-calculator/"
+  }
+ ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2D2RGN6YWH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2D2RGN6YWH');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap-wide inner">
+    <a class="brand" href="../"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#0e6b4d"/><g fill="#fff"><rect x="6" y="6" width="4.4" height="4.4" rx="1.2"/><rect x="13.6" y="6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="6" y="13.6" width="4.4" height="4.4" rx="1.2" opacity=".65"/><rect x="13.6" y="13.6" width="4.4" height="4.4" rx="1.2"/></g></svg><span>Everyday Tools</span></a>
+    <nav class="head-nav" aria-label="Site">
+      <a href="../">All tools</a>
+      <a href="../about/">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+  <div class="wrap crumbs"><a href="../">Home</a><span>/</span>Body Fat Calculator</div>
+    <div class="tool-head">
+      <h1>Body Fat Calculator</h1>
+      <p class="lede">An estimate of body fat percentage from a tape measure, using the method the US Navy uses, with a second estimate from BMI and age beside it.</p>
+    </div>
+    <form class="calc" id="calc" novalidate>
+      <div class="field">
+        <div class="label-row">
+          <span class="label">Sex</span>
+          <div class="seg seg-sm" role="group" aria-label="Sex">
+            <input type="radio" name="sex" id="s-m" value="male" checked>
+            <label for="s-m">Male</label>
+            <input type="radio" name="sex" id="s-f" value="female">
+            <label for="s-f">Female</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="age">Age</label>
+          <div class="input-wrap has-suffix">
+            <input id="age" type="number" inputmode="numeric" min="15" max="90" step="1" value="35">
+            <span class="suffix">years</span>
+          </div>
+        </div>
+        <div class="field">
+          <div class="label-row">
+            <label class="label" for="hcm">Height</label>
+            <div class="seg seg-sm" role="group" aria-label="Height unit">
+              <input type="radio" name="hunit" id="h-cm" value="cm" checked>
+              <label for="h-cm">cm</label>
+              <input type="radio" name="hunit" id="h-ft" value="ft">
+              <label for="h-ft">ft / in</label>
+            </div>
+          </div>
+          <div data-hunit="cm">
+            <div class="input-wrap has-suffix">
+              <input id="hcm" type="number" inputmode="decimal" min="120" max="220" step="1" value="180">
+              <span class="suffix">cm</span>
+            </div>
+          </div>
+          <div data-hunit="ft" hidden>
+            <div class="row2">
+              <div class="input-wrap has-suffix">
+                <input id="hft" type="number" inputmode="numeric" min="3" max="7" step="1" value="5" aria-label="Height in feet">
+                <span class="suffix">ft</span>
+              </div>
+              <div class="input-wrap has-suffix">
+                <input id="hin" type="number" inputmode="numeric" min="0" max="11" step="1" value="11" aria-label="Height in inches">
+                <span class="suffix">in</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="weight">Weight</label>
+          <div class="input-wrap has-suffix">
+            <input id="weight" type="number" inputmode="decimal" min="30" max="250" step="0.5" value="80">
+            <span class="suffix">kg</span>
+          </div>
+        </div>
+        <div class="field">
+          <label class="label" for="neck">Neck</label>
+          <div class="input-wrap has-suffix">
+            <input id="neck" type="number" inputmode="decimal" min="20" max="70" step="0.5" value="38">
+            <span class="suffix">cm</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="field">
+          <label class="label" for="waist">Waist</label>
+          <div class="input-wrap has-suffix">
+            <input id="waist" type="number" inputmode="decimal" min="40" max="200" step="0.5" value="88">
+            <span class="suffix">cm</span>
+          </div>
+        </div>
+        <div class="field" data-sex="female" hidden>
+          <label class="label" for="hip">Hips</label>
+          <div class="input-wrap has-suffix">
+            <input id="hip" type="number" inputmode="decimal" min="50" max="200" step="0.5" value="96">
+            <span class="suffix">cm</span>
+          </div>
+        </div>
+      </div>
+      <p class="hint">Measure at the narrowest point of the waist, at the widest point of the hips, and just below the Adam's apple for the neck, with the tape snug but not compressing.</p>
+
+      <div class="result" id="out" aria-live="polite"></div>
+      <p class="hint">A tape-measure estimate, not a scan. Nothing you type leaves your device.</p>
+      <p class="note"><strong>General information, not medical advice.</strong> Body fat estimates from a tape are rough. If you are making decisions about your health, training or weight, a doctor or registered dietitian can measure properly.</p>
+    </form>
+
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <article class="tool-body">
+      <h2>What this calculator works out</h2>
+      <p>Your body fat percentage from four tape measurements, using the formula the United States Navy has used since the 1980s to decide whether a sailor is within its body composition standard. It also gives a second estimate from your BMI and age, your fat mass and lean mass in kilograms, and the range your result falls into.</p>
+      <p>Two estimates rather than one, because they disagree, and how much they disagree is useful information about how much to trust either.</p>
+
+      <h2>The formula and where it comes from</h2>
+      <p>The Navy method is a circumference equation from Hodgdon and Beckett's 1984 work for the Naval Health Research Center. For men:</p>
+      <div class="formula"><code>%fat = 495 &divide; (1.0324 &minus; 0.19077 &times; log<sub>10</sub>(waist &minus; neck) + 0.15456 &times; log<sub>10</sub>(height)) &minus; 450</code><br><span style="font-size:13px;color:var(--muted)">all measurements in centimetres</span></div>
+      <p>For women the constant and the terms change, and the hips enter the equation because fat distribution differs:</p>
+      <div class="formula"><code>%fat = 495 &divide; (1.29579 &minus; 0.35004 &times; log<sub>10</sub>(waist + hip &minus; neck) + 0.22100 &times; log<sub>10</sub>(height)) &minus; 450</code></div>
+      <p>The second estimate is Deurenberg's 1991 equation, which predicts body fat from BMI, age and sex: <code>%fat = 1.20 &times; BMI + 0.23 &times; age &minus; 10.8 &times; sex &minus; 5.4</code>, with sex as 1 for men and 0 for women. It is cruder, because it assumes everyone with the same BMI has the same build, but it needs no tape and it is a useful cross-check.</p>
+      <p>The ranges shown come from the American Council on Exercise: for men, 6&ndash;13% athletic, 14&ndash;17% fitness, 18&ndash;24% average, 25% and over in the obese range; for women, 14&ndash;20%, 21&ndash;24%, 25&ndash;31% and 32% and over.</p>
+
+      <h2>Who it is for</h2>
+      <p>People tracking a training programme who want a better progress signal than the scale, since muscle gain and fat loss can cancel out in weight. It is also useful for anyone whose BMI says "overweight" while their waist says otherwise, which is common in people who lift.</p>
+      <p>It is not for children or adolescents, who need age-specific references. It is not reliable at the extremes: very lean athletes and people with a lot of excess weight both fall outside the range where the equation was fitted. It is not a substitute for DEXA, hydrostatic weighing or a proper caliper test done by a trained person.</p>
+
+      <h2>A worked example</h2>
+      <p>A man of 35, 180 cm tall, 80 kg, with an 88 cm waist and a 38 cm neck.</p>
+      <ul>
+        <li>Waist &minus; neck = 88 &minus; 38 = 50 cm; log<sub>10</sub>(50) = 1.69897, times 0.19077 = 0.32412</li>
+        <li>log<sub>10</sub>(180) = 2.25527, times 0.15456 = 0.34857</li>
+        <li>Denominator: 1.0324 &minus; 0.32412 + 0.34857 = 1.05686</li>
+        <li>495 &divide; 1.05686 = 468.36, minus 450 = <strong>18.4% body fat</strong></li>
+        <li>That is 80 &times; 0.184 = 14.7 kg of fat and 65.3 kg of lean mass, in the average range for men</li>
+        <li>Cross-check: BMI is 80 &divide; 1.8&sup2; = 24.7, so Deurenberg gives 1.2 &times; 24.7 + 0.23 &times; 35 &minus; 10.8 &minus; 5.4 = <strong>21.5%</strong></li>
+      </ul>
+      <p>The two methods disagree by three points, which is typical. The tape method sees his waist; the BMI method only sees his weight.</p>
+
+      <h2>How to read the result</h2>
+      <p>Track the direction, not the number. A tape measurement taken the same way at the same time of day, once a fortnight, is a good trend line even if the absolute figure is off by two or three points.</p>
+      <p>Waist measurement alone is a strong health signal in its own right. For men, a waist over 94 cm carries raised risk and over 102 cm substantially raised; for women the figures are 80 cm and 88 cm. That is worth knowing whether or not you trust the percentage.</p>
+
+      <h2>Where the method falls short</h2>
+      <p>Everything here depends on the tape. Measured at the navel rather than the narrowest point, a waist can be 4 cm larger, which moves the estimate by several points. A tape pulled tight enough to compress the skin does the same in the other direction.</p>
+      <p>The equations were fitted on military populations, which are younger and fitter than the general public, and they were fitted decades ago on a different mix of bodies. They also assume a typical fat distribution: someone who carries fat mostly around the middle, or mostly on the hips, will be misjudged in a predictable direction.</p>
+
+      <h2>Medical note</h2>
+      <p>This is general information, not medical advice. A tape estimate cannot diagnose anything. If you are considering a big change in weight, training or diet, or if you have a health condition, talk to a doctor or registered dietitian, who can measure properly and interpret the result.</p>
+      <p class="updated">Last updated 1 January 2027.</p>
+    </article>
+<aside class="ad" aria-label="Advertisement"><!-- AdSense unit goes here after approval --></aside>
+    <section class="related" aria-label="Other tools">
+      <h2>Other tools</h2>
+      <ul>
+        <li><a href="../calorie-calculator/">Calorie Calculator<span>Daily calories from your age, height, weight…</span></a></li>
+        <li><a href="../ideal-weight-calculator/">Ideal Weight Calculator<span>A healthy weight range for your height, with…</span></a></li>
+        <li><a href="../bmi-calculator/">BMI Calculator<span>Your body mass index on the WHO scale, plus…</span></a></li>
+        <li><a href="../water-intake-calculator/">Water Intake Calculator<span>A daily water target from your weight,…</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('calc');
+  var out = document.getElementById('out');
+  function num(id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : null; }
+  function radio(n) { var e = document.querySelector('input[name="' + n + '"]:checked'); return e ? e.value : null; }
+  function heightCm() {
+    if (radio('hunit') === 'cm') return num('hcm');
+    var ft = num('hft') || 0, inch = num('hin') || 0;
+    if (!ft && !inch) return null;
+    return (ft * 12 + inch) * 2.54;
+  }
+  function band(pct, sex) {
+    if (sex === 'male') {
+      if (pct < 6) return 'Essential fat or below';
+      if (pct < 14) return 'Athletic';
+      if (pct < 18) return 'Fitness';
+      if (pct < 25) return 'Average';
+      return 'Obese range';
+    }
+    if (pct < 14) return 'Essential fat or below';
+    if (pct < 21) return 'Athletic';
+    if (pct < 25) return 'Fitness';
+    if (pct < 32) return 'Average';
+    return 'Obese range';
+  }
+  function calc() {
+    var sex = radio('sex');
+    var age = num('age'), h = heightCm(), w = num('weight'), neck = num('neck'), waist = num('waist'), hip = num('hip');
+    if (!age || !h || !w || !neck || !waist || h < 100 || h > 250 || w < 25 || w > 300) {
+      out.innerHTML = '<p class="cap">Fill in age, height, weight, neck and waist to see an estimate.</p>';
+      return;
+    }
+    var navy;
+    if (sex === 'male') {
+      if (waist - neck <= 0) { out.innerHTML = '<p class="cap">The waist measurement has to be larger than the neck one.</p>'; return; }
+      navy = 495 / (1.0324 - 0.19077 * Math.log10(waist - neck) + 0.15456 * Math.log10(h)) - 450;
+    } else {
+      if (!hip) { out.innerHTML = '<p class="cap">For the female formula, add the hip measurement.</p>'; return; }
+      if (waist + hip - neck <= 0) { out.innerHTML = '<p class="cap">Check those measurements: waist plus hips has to be larger than the neck.</p>'; return; }
+      navy = 495 / (1.29579 - 0.35004 * Math.log10(waist + hip - neck) + 0.22100 * Math.log10(h)) - 450;
+    }
+    var bmi = w / Math.pow(h / 100, 2);
+    var deur = 1.20 * bmi + 0.23 * age - 10.8 * (sex === 'male' ? 1 : 0) - 5.4;
+    if (navy < 2) navy = 2;
+    if (deur < 2) deur = 2;
+    var fat = w * navy / 100;
+    var lean = w - fat;
+    var html = '';
+    html += '<div class="big">' + navy.toFixed(1) + '% <small>body fat</small></div>';
+    html += '<p class="cap">By the US Navy tape method, which puts you in the ' + band(navy, sex).toLowerCase() + ' range for ' + (sex === 'male' ? 'men' : 'women') + '.</p>';
+    html += '<div class="stats">';
+    html += '<div class="stat"><div class="k">Fat mass</div><div class="v">' + fat.toFixed(1) + ' kg</div></div>';
+    html += '<div class="stat"><div class="k">Lean mass</div><div class="v">' + lean.toFixed(1) + ' kg</div></div>';
+    html += '<div class="stat"><div class="k">From BMI and age</div><div class="v">' + deur.toFixed(1) + '%</div></div>';
+    html += '<div class="stat"><div class="k">Your BMI</div><div class="v">' + bmi.toFixed(1) + '</div></div>';
+    html += '</div>';
+    html += '<p class="cap">The two methods differ by ' + Math.abs(navy - deur).toFixed(1) + ' points. That gap is the honest measure of how rough a tape estimate is; the tape method is usually the better of the two.</p>';
+    out.innerHTML = html;
+  }
+  form.addEventListener('input', calc);
+  form.addEventListener('change', calc);
+  form.addEventListener('submit', function (e) { e.preventDefault(); calc(); });
+  var hs = document.querySelectorAll('input[name="hunit"]');
+  for (var i = 0; i < hs.length; i++) {
+    hs[i].addEventListener('change', function () {
+      var isCm = radio('hunit') === 'cm';
+      document.querySelector('[data-hunit="cm"]').hidden = !isCm;
+      document.querySelector('[data-hunit="ft"]').hidden = isCm;
+    });
+  }
+  var ss = document.querySelectorAll('input[name="sex"]');
+  for (var j = 0; j < ss.length; j++) {
+    ss[j].addEventListener('change', function () {
+      document.querySelector('[data-sex="female"]').hidden = radio('sex') !== 'female';
+      calc();
+    });
+  }
+  calc();
+})();
+</script>
+<footer class="site-foot">
+  <div class="wrap-wide inner">
+    <div>
+      <div class="foot-brand">Everyday Tools</div>
+      <div>Free calculators and converters that run in your browser.</div>
+    </div>
+    <nav aria-label="Tools">
+      <a href="../calorie-calculator/">Calorie Calculator</a>
+      <a href="../ideal-weight-calculator/">Ideal Weight Calculator</a>
+      <a href="../age-calculator/">Age Calculator</a>
+      <a href="../unit-converter/">Unit Converter</a>
+      <a href="../percentage-calculator/">Percentage Calculator</a>
+      <a href="../bmi-calculator/">BMI Calculator</a>
+      <a href="../loan-payment-calculator/">Loan Payment Calculator</a>
+      <a href="../compound-interest-calculator/">Compound Interest Calculator</a>
+      <a href="../discount-calculator/">Discount Calculator</a>
+      <a href="../date-difference-calculator/">Date Difference Calculator</a>
+      <a href="../time-zone-converter/">Time Zone Converter</a>
+      <a href="../word-counter/">Word Counter</a>
+      <a href="../random-number-generator/">Random Number Generator</a>
+      <a href="../password-generator/">Password Generator</a>
+      <a href="../fuel-cost-calculator/">Fuel Cost Calculator</a>
+      <a href="../tip-calculator/">Tip Calculator</a>
+      <a href="../cooking-measurement-converter/">Cooking Measurement Converter</a>
+      <a href="../water-intake-calculator/">Water Intake Calculator</a>
+      <a href="../body-fat-calculator/">Body Fat Calculator</a>
+      <a href="../about/">About</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
